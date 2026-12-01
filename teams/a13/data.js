@@ -8,8 +8,8 @@ window.SITE_DATA = {
     "sectionCode": "AP015",
     "teamCode": "AP113",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-11-24",
-    "resultsLoadedFromSite": "24th November 26 @ 11:36:08 PM",
+    "lastUpdated": "2026-12-01",
+    "resultsLoadedFromSite": "1st December 26 @ 08:58:49 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP015&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP015&style=",
     "dataPath": "teams/a13/data.json",
@@ -146,7 +146,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Simranjeev Chawla",
-      "played": 5,
+      "played": 6,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -163,7 +163,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Justin Herrmann",
-      "played": 4,
+      "played": 5,
       "emergencyApps": 0,
       "order": 2,
       "emergency": false
@@ -3115,6 +3115,120 @@ window.SITE_DATA = {
           ]
         }
       ]
+    },
+    {
+      "round": 7,
+      "date": "2026-11-28",
+      "matches": [
+        {
+          "matchId": "AP015071",
+          "home": "Berwick",
+          "away": "Oakleigh",
+          "homePts": 7.5,
+          "homeR": 2,
+          "homeS": 5,
+          "homeG": 31,
+          "awayPts": 0.5,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 14,
+          "homePlayers": [
+            "Simranjeev Chawla",
+            "Justin Herrmann"
+          ],
+          "awayPlayers": [
+            "Rushi Raparel",
+            "Anusheyan Raveendiran",
+            "Chris Kalaitzis"
+          ],
+          "homePositions": {
+            "Simranjeev Chawla": 1,
+            "Justin Herrmann": 2
+          },
+          "awayPositions": {
+            "Rushi Raparel": 1,
+            "Anusheyan Raveendiran": 2,
+            "Chris Kalaitzis": 3
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Simranjeev Chawla"
+              ],
+              "awayPlayers": [
+                "Rushi Raparel"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ]
+              ],
+              "homeSets": 1,
+              "awaySets": 0,
+              "homeGames": 6,
+              "awayGames": 2,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Justin Herrmann"
+              ],
+              "awayPlayers": [
+                "Anusheyan Raveendiran"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 3,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Simranjeev Chawla",
+                "Justin Herrmann"
+              ],
+              "awayPlayers": [
+                "Anusheyan Raveendiran",
+                "Chris Kalaitzis"
+              ],
+              "sets": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  7,
+                  5
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 13,
+              "awayGames": 9,
+              "winner": "home"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3273,7 +3387,7 @@ window.SITE_DATA = {
         "name": "Rushi Raparel",
         "order": 1,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Rushi Ruparal",
@@ -3285,13 +3399,13 @@ window.SITE_DATA = {
         "name": "Anusheyan Raveendiran",
         "order": 2,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Chris Kalaitzis",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Hari Babu",
@@ -3302,7 +3416,7 @@ window.SITE_DATA = {
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-11-24",
+    "asOfDate": "2026-12-01",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A 13, from trols.org.au.",
     "rounds": [
       {

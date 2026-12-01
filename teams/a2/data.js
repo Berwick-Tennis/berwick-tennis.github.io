@@ -8,8 +8,8 @@ window.SITE_DATA = {
     "sectionCode": "AP004",
     "teamCode": "AP025",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-11-24",
-    "resultsLoadedFromSite": "24th November 26 @ 11:36:08 PM",
+    "lastUpdated": "2026-12-01",
+    "resultsLoadedFromSite": "1st December 26 @ 08:58:49 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP004&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP004&style=",
     "dataPath": "teams/a2/data.json",
@@ -3397,7 +3397,7 @@ window.SITE_DATA = {
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-11-24",
+    "asOfDate": "2026-12-01",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A 2, from trols.org.au.",
     "rounds": [
       {

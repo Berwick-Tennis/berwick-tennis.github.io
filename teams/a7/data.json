@@ -8,8 +8,8 @@
     "sectionCode": "AP009",
     "teamCode": "AP065",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-11-24",
-    "resultsLoadedFromSite": "24th November 26 @ 11:36:08 PM",
+    "lastUpdated": "2026-12-01",
+    "resultsLoadedFromSite": "1st December 26 @ 08:58:49 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP009&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP009&style=",
     "dataPath": "teams/a7/data.json",
@@ -129,7 +129,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Jordan Gunnoo",
-      "played": 5,
+      "played": 6,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -146,7 +146,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Joseph Hovens",
-      "played": 4,
+      "played": 5,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -163,7 +163,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Chung Tan",
-      "played": 5,
+      "played": 6,
       "emergencyApps": 0,
       "order": 2,
       "emergency": false
@@ -180,7 +180,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Andrew Diakoff",
-      "played": 5,
+      "played": 6,
       "emergencyApps": 0,
       "order": 3,
       "emergency": false
@@ -2943,6 +2943,114 @@
           ]
         }
       ]
+    },
+    {
+      "round": 7,
+      "date": "2026-11-28",
+      "matches": [
+        {
+          "matchId": "AP009073",
+          "home": "Berwick",
+          "away": "Wheelers Hill",
+          "homePts": 5.0,
+          "homeR": 1,
+          "homeS": 2,
+          "homeG": 14,
+          "awayPts": 4.0,
+          "awayR": 0,
+          "awayS": 1,
+          "awayG": 12,
+          "homePlayers": [
+            "Jordan Gunnoo",
+            "Chung Tan",
+            "Joseph Hovens",
+            "Andrew Diakoff"
+          ],
+          "awayPlayers": [
+            "Karl Wokulski",
+            "Luke Briffa"
+          ],
+          "homePositions": {
+            "Jordan Gunnoo": 1,
+            "Chung Tan": 2,
+            "Joseph Hovens": 3,
+            "Andrew Diakoff": 4
+          },
+          "awayPositions": {
+            "Karl Wokulski": 1,
+            "Luke Briffa": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Jordan Gunnoo"
+              ],
+              "awayPlayers": [
+                "Karl Wokulski"
+              ],
+              "sets": [],
+              "homeSets": 0,
+              "awaySets": 0,
+              "homeGames": 0,
+              "awayGames": 0,
+              "winner": "away",
+              "incomplete": true
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Chung Tan"
+              ],
+              "awayPlayers": [
+                "Luke Briffa"
+              ],
+              "sets": [],
+              "homeSets": 0,
+              "awaySets": 0,
+              "homeGames": 0,
+              "awayGames": 0,
+              "winner": "away",
+              "incomplete": true
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Joseph Hovens",
+                "Andrew Diakoff"
+              ],
+              "awayPlayers": [
+                "Karl Wokulski",
+                "Luke Briffa"
+              ],
+              "sets": [
+                [
+                  2,
+                  6
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 14,
+              "awayGames": 12,
+              "winner": "home"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3038,16 +3146,16 @@
         "played": 4
       },
       {
-        "name": "Luke Briffa",
-        "order": 1,
-        "emergency": false,
-        "played": 2
-      },
-      {
         "name": "Karl Wokulski",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
+      },
+      {
+        "name": "Luke Briffa",
+        "order": 2,
+        "emergency": false,
+        "played": 3
       },
       {
         "name": "Steven Rubinic",
@@ -3142,7 +3250,7 @@
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-11-24",
+    "asOfDate": "2026-12-01",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A 7, from trols.org.au.",
     "rounds": [
       {

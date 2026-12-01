@@ -8,8 +8,8 @@ window.SITE_DATA = {
     "sectionCode": "AP034",
     "teamCode": "AP265",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-11-24",
-    "resultsLoadedFromSite": "24th November 26 @ 11:36:08 PM",
+    "lastUpdated": "2026-12-01",
+    "resultsLoadedFromSite": "1st December 26 @ 08:58:49 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP034&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP034&style=",
     "dataPath": "teams/rubbers-a1/data.json",
@@ -2502,7 +2502,7 @@ window.SITE_DATA = {
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-11-24",
+    "asOfDate": "2026-12-01",
     "note": "Full fixture for all 4 teams in Open Rubbers A 1, from trols.org.au.",
     "rounds": [
       {

@@ -8,8 +8,8 @@
     "sectionCode": "AP031",
     "teamCode": "AP241",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-11-24",
-    "resultsLoadedFromSite": "24th November 26 @ 11:36:08 PM",
+    "lastUpdated": "2026-12-01",
+    "resultsLoadedFromSite": "1st December 26 @ 08:58:49 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP031&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP031&style=",
     "dataPath": "teams/b2/data.json",
@@ -56,8 +56,8 @@
       "address": "85 - 95 Capital Ave, Capital Ave, Glen Waverley",
       "courtType": "En-tout-cas (porous) — 6 courts",
       "clubhousePhone": "0431 457 206",
-      "contactName": "Andrew Paterson",
-      "contactPhone": "",
+      "contactName": "Malcolm Reid",
+      "contactPhone": "0407 078 560",
       "notes": ""
     },
     {
@@ -67,8 +67,8 @@
       "address": "85 - 95 Capital Ave, Capital Ave, Glen Waverley",
       "courtType": "En-tout-cas (porous) — 6 courts",
       "clubhousePhone": "0431 457 206",
-      "contactName": "Andrew Paterson",
-      "contactPhone": "",
+      "contactName": "Malcolm Reid",
+      "contactPhone": "0407 078 560",
       "notes": ""
     },
     {
@@ -3190,7 +3190,7 @@
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-11-24",
+    "asOfDate": "2026-12-01",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles B 2, from trols.org.au.",
     "rounds": [
       {

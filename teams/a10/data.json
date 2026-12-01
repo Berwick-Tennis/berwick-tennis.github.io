@@ -8,8 +8,8 @@
     "sectionCode": "AP012",
     "teamCode": "AP089",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-11-24",
-    "resultsLoadedFromSite": "24th November 26 @ 11:36:08 PM",
+    "lastUpdated": "2026-12-01",
+    "resultsLoadedFromSite": "1st December 26 @ 08:58:49 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP012&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP012&style=",
     "dataPath": "teams/a10/data.json",
@@ -146,7 +146,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Vignesh Pakkiam",
-      "played": 4,
+      "played": 5,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -163,7 +163,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Huss Shafai",
-      "played": 3,
+      "played": 4,
       "emergencyApps": 0,
       "order": 2,
       "emergency": false
@@ -2940,6 +2940,128 @@
           ]
         }
       ]
+    },
+    {
+      "round": 7,
+      "date": "2026-11-28",
+      "matches": [
+        {
+          "matchId": "AP012073",
+          "home": "Berwick",
+          "away": "MCC Glen Iris",
+          "homePts": 8.0,
+          "homeR": 3,
+          "homeS": 6,
+          "homeG": 38,
+          "awayPts": 1.0,
+          "awayR": 0,
+          "awayS": 1,
+          "awayG": 15,
+          "homePlayers": [
+            "Vignesh Pakkiam",
+            "Huss Shafai"
+          ],
+          "awayPlayers": [
+            "Heath Kamphuis",
+            "Zoran Savanovic"
+          ],
+          "homePositions": {
+            "Vignesh Pakkiam": 1,
+            "Huss Shafai": 2
+          },
+          "awayPositions": {
+            "Heath Kamphuis": 1,
+            "Zoran Savanovic": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Zoran Savanovic"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Vignesh Pakkiam"
+              ],
+              "awayPlayers": [
+                "Heath Kamphuis"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 14,
+              "awayGames": 10,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Huss Shafai"
+              ],
+              "awayPlayers": [
+                "Zoran Savanovic"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 2,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Vignesh Pakkiam",
+                "Huss Shafai"
+              ],
+              "awayPlayers": [
+                "Heath Kamphuis",
+                "Zoran Savanovic"
+              ],
+              "sets": [
+                [
+                  6,
+                  0
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 3,
+              "winner": "home"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3044,7 +3166,7 @@
         "name": "Heath Kamphuis",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Martin Wollin",
@@ -3063,6 +3185,12 @@
         "order": null,
         "emergency": true,
         "played": 2
+      },
+      {
+        "name": "Zoran Savanovic",
+        "order": null,
+        "emergency": true,
+        "played": 1
       }
     ],
     "Langwarrin": [
@@ -3151,7 +3279,7 @@
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-11-24",
+    "asOfDate": "2026-12-01",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A 10, from trols.org.au.",
     "rounds": [
       {

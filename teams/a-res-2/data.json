@@ -4,8 +4,8 @@
     "section": "Open Singles/Doubles A Reserve 2",
     "sectionCode": "AP020",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-11-24",
-    "resultsLoadedFromSite": "24th November 26 @ 11:36:08 PM",
+    "lastUpdated": "2026-12-01",
+    "resultsLoadedFromSite": "1st December 26 @ 08:58:49 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP020&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP020&style=",
     "archives": [
@@ -153,7 +153,7 @@
       "utrDoublesReliability": 40,
       "name": "Tom Maloney",
       "order": 2,
-      "played": 4,
+      "played": 5,
       "emergency": false,
       "emergencyApps": 0
     },
@@ -187,7 +187,7 @@
       "utrDoublesReliability": 100,
       "name": "Shannon Watson",
       "order": 4,
-      "played": 5,
+      "played": 6,
       "emergency": false,
       "emergencyApps": 0
     },
@@ -3033,6 +3033,126 @@
           ]
         }
       ]
+    },
+    {
+      "round": 7,
+      "date": "2026-11-28",
+      "matches": [
+        {
+          "matchId": "AP020072",
+          "home": "Centenary Park",
+          "away": "Berwick",
+          "homePts": 0.0,
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 2,
+          "awayPts": 8.0,
+          "awayR": 3,
+          "awayS": 6,
+          "awayG": 36,
+          "homePlayers": [
+            "Max Schroeder",
+            "Eddie Schroeder",
+            "Eddie Meach"
+          ],
+          "awayPlayers": [
+            "Tom Maloney",
+            "Shannon Watson"
+          ],
+          "homePositions": {
+            "Max Schroeder": 1,
+            "Eddie Schroeder": 2,
+            "Eddie Meach": 3
+          },
+          "awayPositions": {
+            "Tom Maloney": 1,
+            "Shannon Watson": 2
+          },
+          "homeEmergencies": [
+            "Eddie Meach"
+          ],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Max Schroeder"
+              ],
+              "awayPlayers": [
+                "Tom Maloney"
+              ],
+              "sets": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  0,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 0,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Eddie Schroeder"
+              ],
+              "awayPlayers": [
+                "Shannon Watson"
+              ],
+              "sets": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  0,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 1,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Eddie Schroeder",
+                "Eddie Meach"
+              ],
+              "awayPlayers": [
+                "Tom Maloney",
+                "Shannon Watson"
+              ],
+              "sets": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 1,
+              "awayGames": 12,
+              "winner": "away"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3090,16 +3210,22 @@
     ],
     "Centenary Park": [
       {
-        "name": "Eddie Schroeder",
-        "order": 1,
-        "emergency": false,
-        "played": 4
-      },
-      {
         "name": "James Emery",
         "order": 1,
         "emergency": false,
         "played": 2
+      },
+      {
+        "name": "Max Schroeder",
+        "order": 1,
+        "emergency": false,
+        "played": 1
+      },
+      {
+        "name": "Eddie Schroeder",
+        "order": 2,
+        "emergency": false,
+        "played": 5
       },
       {
         "name": "Heron Cruz",
@@ -3123,7 +3249,7 @@
         "name": "Eddie Meach",
         "order": null,
         "emergency": true,
-        "played": 1
+        "played": 2
       }
     ],
     "Essex Heights": [
@@ -3220,7 +3346,7 @@
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-11-24",
+    "asOfDate": "2026-12-01",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A Reserve 2, from trols.org.au.",
     "rounds": [
       {
