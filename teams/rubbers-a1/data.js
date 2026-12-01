@@ -2329,6 +2329,40 @@ window.SITE_DATA = {
           ]
         }
       ]
+    },
+    {
+      "round": 7,
+      "date": "2026-11-28",
+      "matches": [
+        {
+          "matchId": null,
+          "home": "Oakleigh",
+          "away": "Glen Waverley",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 5.0,
+          "awayPts": 5.0,
+          "washout": true
+        },
+        {
+          "matchId": null,
+          "home": "Glenvale",
+          "away": "Berwick",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 5.0,
+          "awayPts": 5.0,
+          "washout": true
+        }
+      ]
     }
   ],
   "teamRosters": {

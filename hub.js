@@ -28,20 +28,13 @@ function ladder(d) {
       const wash = !!m.washout || !(m.homePts || m.awayPts || m.homeR || m.awayR || m.homeS || m.awayS || m.homeG || m.awayG);
       x.played++; x.pts += m[`${s}Pts`]; if (!wash) { won ? x.w++ : x.l++; }
       x.sF += m[`${s}S`]; x.sA += m[`${o}S`]; x.gF += m[`${s}G`]; x.gA += m[`${o}G`];
-      x.form.push({ r: wash ? "R" : won ? "W" : "L", round: r.round, idx, opp: m[o], score: `${m[`${s}Pts`]}-${m[`${o}Pts`]}` });
+      x.form.push({ r: wash ? "R" : won ? "W" : "L", round: r.round, idx, opp: m[o], score: `${m[`${s}Pts`]}-${m[`${o}Pts`]}`, forfeit: !!m.forfeit });
     });
   }));
-  const lastR = d.results.reduce((mx, r) => Math.max(mx, r.round), 0);
-  (((d.remainingFixtures || {}).rounds) || []).filter(fr => fr.round <= lastR).forEach(fr => {
-    const res = d.results.find(r => r.round === fr.round);
-    (fr.matches || []).forEach(fx => {
-      if (res && res.matches.some(m => m.home === fx.home && m.away === fx.away)) return;
-      [[fx.home, fx.away], [fx.away, fx.home]].forEach(([me, opp]) => { if (t[me]) t[me].form.push({ r: "R", round: fr.round, opp, score: "0-0" }); });
-    });
-  });
+  // Wash outs (points split) and forfeits (winner takes all) come straight from TROLS as results.
   Object.values(t).forEach(x => x.form.sort((a, b) => a.round - b.round));
   const pct = (a, b) => a + b ? a / (a + b) : 0;
-  return Object.values(t).sort((a, b) => b.pts - a.pts || pct(b.sF, b.sA) - pct(a.sF, a.sA) || pct(b.gF, b.gA) - pct(a.gF, a.gA) || a.team.localeCompare(b.team))
+  return Object.values(t).sort((a, b) => b.pts - a.pts || pct(b.gF, b.gA) - pct(a.gF, a.gA) || pct(b.sF, b.sA) - pct(a.sF, a.sA) || a.team.localeCompare(b.team))
     .map((x, i) => ({ ...x, pos: i + 1 }));
 }
 
@@ -69,7 +62,7 @@ function lastResult(d) {
 }
 
 function pill(f, path) {
-  const tip = `Rd ${f.round} v ${f.opp} — ${f.r === "R" ? "washed out" : (f.r === "W" ? "Won " : "Lost ") + f.score}`;
+  const tip = `Rd ${f.round} v ${f.opp} — ${f.r === "R" ? `washed out (${f.score})` : (f.r === "W" ? "Won " : "Lost ") + (f.forfeit ? "on forfeit " : "") + f.score}`;
   const inner = f.r === "R" ? "🌧️" : f.r;
   if (f.r === "R" || f.idx == null || !path) return `<span class="pill ${f.r}" data-tip="${esc(tip)}" tabindex="0">${inner}</span>`;
   return `<a class="pill ${f.r} goto" href="${path}#match-${f.round}-${f.idx}" data-tip="${esc(tip + " — click to view")}">${inner}</a>`;

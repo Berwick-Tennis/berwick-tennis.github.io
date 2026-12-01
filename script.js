@@ -288,7 +288,8 @@ function isWashout(m) {
 function formPill(f) {
   const where = f.home === undefined ? "v" : (f.home ? "v" : "@");
   const head = `Rd ${f.round}${f.date ? " · " + shortDate(f.date) : ""} · ${where} ${f.opponent}`;
-  const tip = f.result === "R" ? `${head} — washed out`
+  const tip = f.result === "R" ? `${head} — washed out (${fmtPts(f.pts)} pts each)`
+    : f.forfeitedBy ? `${head} — ${f.result === "W" ? "Won" : "Lost"} on forfeit ${fmtPts(f.pts)}–${fmtPts(f.oppPts)}`
     : `${head} — ${f.result === "W" ? "Won" : "Lost"} ${fmtPts(f.pts)}–${fmtPts(f.oppPts)}` +
       (f.m ? ` (rubbers ${f.m.r}–${f.m.or}, sets ${f.m.s}–${f.m.os}, games ${f.m.g}–${f.m.og})` : "");
   const go = f.result !== "R" && f.idx != null ? ` data-goto="${f.round}-${f.idx}" role="link"` : "";
@@ -347,7 +348,8 @@ function shortDate(iso) {
 // Hover text for one match, from one team's point of view (or neutral when me is null).
 function matchTip(m, round, date, me) {
   const head = `Rd ${round}${date ? " · " + shortDate(date) : ""} · ${m.home} v ${m.away}`;
-  if (isWashout(m)) return `${head} — washed out`;
+  if (isWashout(m)) return `${head} — washed out (${fmtPts(m.homePts)}–${fmtPts(m.awayPts)})`;
+  if (m.forfeit) return `${head} — ${m.forfeitedBy} forfeited (${fmtPts(m.homePts)}–${fmtPts(m.awayPts)})`;
   // Neutral view: tell it from the winner's side.
   const neutral = !me;
   if (neutral) me = m.awayPts > m.homePts ? m.away : m.home;
@@ -384,24 +386,15 @@ function computeLadder() {
       h.gFor += m.homeG; h.gAgainst += m.awayG;
       a.gFor += m.awayG; a.gAgainst += m.homeG;
       const washout = isWashout(m);
-      h.form.push({ round: round.round, idx, date: round.date, home: true, result: washout ? "R" : (m.homePts > m.awayPts ? "W" : "L"), opponent: m.away, pts: m.homePts, oppPts: m.awayPts,
+      const ff = m.forfeit ? { forfeitedBy: m.forfeitedBy } : {};
+      h.form.push({ ...ff, round: round.round, idx, date: round.date, home: true, result: washout ? "R" : (m.homePts > m.awayPts ? "W" : "L"), opponent: m.away, pts: m.homePts, oppPts: m.awayPts,
         m: { r: m.homeR, or: m.awayR, s: m.homeS, os: m.awayS, g: m.homeG, og: m.awayG } });
-      a.form.push({ round: round.round, idx, date: round.date, home: false, result: washout ? "R" : (m.awayPts > m.homePts ? "W" : "L"), opponent: m.home, pts: m.awayPts, oppPts: m.homePts,
+      a.form.push({ ...ff, round: round.round, idx, date: round.date, home: false, result: washout ? "R" : (m.awayPts > m.homePts ? "W" : "L"), opponent: m.home, pts: m.awayPts, oppPts: m.homePts,
         m: { r: m.awayR, or: m.homeR, s: m.awayS, os: m.homeS, g: m.awayG, og: m.homeG } });
     });
   });
 
-  // Fixtures in rounds already played that have no result on TROLS were washed out.
-  const lastRound = DATA.results.reduce((mx, r) => Math.max(mx, r.round), 0);
-  (((DATA.remainingFixtures || {}).rounds) || []).filter(fr => fr.round <= lastRound).forEach(fr => {
-    const res = DATA.results.find(r => r.round === fr.round);
-    (fr.matches || []).forEach(fx => {
-      if (res && res.matches.some(m => m.home === fx.home && m.away === fx.away)) return;
-      [[fx.home, fx.away], [fx.away, fx.home]].forEach(([me, opp]) => {
-        if (teams[me]) teams[me].form.push({ round: fr.round, date: fr.date, home: me === fx.home, result: "R", opponent: opp, pts: 0, oppPts: 0 });
-      });
-    });
-  });
+  // Wash outs (points split) and forfeits (winner takes all) come straight from TROLS as results.
   Object.values(teams).forEach(t => t.form.sort((x, y) => x.round - y.round));
 
   const list = Object.values(teams).map(t => {
@@ -411,9 +404,10 @@ function computeLadder() {
   });
 
   list.sort((x, y) => {
+    // Same order as the TROLS ladder: points, then games won %.
     if (y.pts !== x.pts) return y.pts - x.pts;
-    if (y.setPct !== x.setPct) return y.setPct - x.setPct;
     if (y.gamePct !== x.gamePct) return y.gamePct - x.gamePct;
+    if (y.setPct !== x.setPct) return y.setPct - x.setPct;
     return x.team.localeCompare(y.team);
   });
 
@@ -1200,7 +1194,7 @@ function renderLadder() {
       </tbody>
     </table>
     </div>
-    <p class="muted" style="margin-top:0.5rem;">Ladder is calculated live from match results below. Tiebreak order: Points &rarr; Set % &rarr; Game %.</p>
+    <p class="muted" style="margin-top:0.5rem;">Ladder is calculated live from match results below. Tiebreak order: Points &rarr; Game % &rarr; Set %.</p>
   `;
 }
 
@@ -1363,8 +1357,10 @@ function renderResults() {
           ${r.matches.map((m, idx) => `
             <tr id="match-${r.round}-${idx}" class="${m.home === OUR_TEAM || m.away === OUR_TEAM ? "us-row" : ""}">
               <td>${m.rubbers && m.rubbers.length ? `<button class="match-home-link" data-round="${r.round}" data-idx="${idx}">${escapeHtml(m.home)}</button>` : escapeHtml(m.home)}</td>
+              ${m.washout || m.forfeit ? `<td>${m.homePts.toFixed(1)}</td><td colspan="3" class="muted small">${m.washout ? "Wash out" : escapeHtml(m.forfeitedBy) + " forfeited"}</td>
+              <td>${m.awayPts.toFixed(1)}</td><td colspan="3" class="muted small">${m.washout ? "points split" : "winner takes all"}</td>` : `
               <td>${m.homePts.toFixed(1)}</td><td>${m.homeR}</td><td>${m.homeS}</td><td>${m.homeG}</td>
-              <td>${m.awayPts.toFixed(1)}</td><td>${m.awayR}</td><td>${m.awayS}</td><td>${m.awayG}</td>
+              <td>${m.awayPts.toFixed(1)}</td><td>${m.awayR}</td><td>${m.awayS}</td><td>${m.awayG}</td>`}
               <td>${escapeHtml(m.away)}</td>
             </tr>
             <tr class="rubber-detail" id="detail-${r.round}-${idx}" style="display:none;">

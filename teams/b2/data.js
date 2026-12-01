@@ -2523,6 +2523,20 @@ window.SITE_DATA = {
               "winner": "home"
             }
           ]
+        },
+        {
+          "matchId": null,
+          "home": "Narre Warren Green",
+          "away": "Narre Warren Gold",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
         }
       ]
     },
@@ -2995,6 +3009,68 @@ window.SITE_DATA = {
               "winner": "away"
             }
           ]
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "date": "2026-11-28",
+      "matches": [
+        {
+          "matchId": null,
+          "home": "Legend Park Green",
+          "away": "St. Paul Apostle",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        },
+        {
+          "matchId": null,
+          "home": "Berwick",
+          "away": "Legend Park Yellow",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        },
+        {
+          "matchId": null,
+          "home": "Pakenham",
+          "away": "Narre Warren Gold",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        },
+        {
+          "matchId": null,
+          "home": "Narre Warren Green",
+          "away": "Endeavour Hills",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
         }
       ]
     }

@@ -20,7 +20,7 @@ function cxLadderUpto(n) {
     });
   }));
   const p = (a, b) => (a + b ? a / (a + b) : 0);
-  const L = Object.values(t).sort((a, b) => b.pts - a.pts || p(b.sF, b.sA) - p(a.sF, a.sA) || p(b.gF, b.gA) - p(a.gF, a.gA) || a.team.localeCompare(b.team));
+  const L = Object.values(t).sort((a, b) => b.pts - a.pts || p(b.gF, b.gA) - p(a.gF, a.gA) || p(b.sF, b.sA) - p(a.sF, a.sA) || a.team.localeCompare(b.team));
   const out = {};
   L.forEach((x, i) => out[x.team] = { pos: i + 1, pts: x.pts });
   return out;
@@ -32,6 +32,7 @@ function cxOurData() {
   const P = n => players[n] || (players[n] = { name: n, w: 0, l: 0, sw: 0, sl: 0, dw: 0, dl: 0, gF: 0, gA: 0, sgF: 0, sgA: 0, dgF: 0, dgA: 0, form: [] });
   cxRounds().forEach(r => r.matches.forEach(m => {
     if (m.home !== OUR_TEAM && m.away !== OUR_TEAM) return;
+    if (m.washout || m.forfeit) return; // no tennis played
     const s = m.home === OUR_TEAM ? "home" : "away", o = s === "home" ? "away" : "home";
     matches.push({ round: r.round, date: r.date, opp: m[o], home: s === "home", us: m[`${s}Pts`], them: m[`${o}Pts`], gF: m[`${s}G`], gA: m[`${o}G`], rubbers: m.rubbers || [], s, o });
     (m.rubbers || []).forEach(rb => {

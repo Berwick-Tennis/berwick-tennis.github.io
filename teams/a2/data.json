@@ -3150,6 +3150,68 @@
           ]
         }
       ]
+    },
+    {
+      "round": 7,
+      "date": "2026-11-28",
+      "matches": [
+        {
+          "matchId": null,
+          "home": "Chadstone",
+          "away": "Burden Park",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        },
+        {
+          "matchId": null,
+          "home": "Burwood",
+          "away": "Langwarrin",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        },
+        {
+          "matchId": null,
+          "home": "MCC Glen Iris",
+          "away": "Narre Warren",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        },
+        {
+          "matchId": null,
+          "home": "Oakleigh",
+          "away": "Berwick",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        }
+      ]
     }
   ],
   "teamRosters": {

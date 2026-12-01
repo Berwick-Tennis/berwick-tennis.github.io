@@ -684,6 +684,21 @@
               "winner": "home"
             }
           ]
+        },
+        {
+          "matchId": null,
+          "home": "Upwey South",
+          "away": "Doveton",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 8.0,
+          "awayPts": 0.0,
+          "forfeit": true,
+          "forfeitedBy": "Doveton"
         }
       ]
     },
@@ -1995,6 +2010,20 @@
               "winner": "home"
             }
           ]
+        },
+        {
+          "matchId": null,
+          "home": "Wheelers Hill",
+          "away": "Doveton",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
         }
       ]
     },
@@ -2949,6 +2978,35 @@
       "date": "2026-11-28",
       "matches": [
         {
+          "matchId": null,
+          "home": "East Malvern",
+          "away": "Doveton",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 8.0,
+          "awayPts": 0.0,
+          "forfeit": true,
+          "forfeitedBy": "Doveton"
+        },
+        {
+          "matchId": null,
+          "home": "Glenvale",
+          "away": "N'hill P'wood",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        },
+        {
           "matchId": "AP009073",
           "home": "Berwick",
           "away": "Wheelers Hill",
@@ -3049,6 +3107,20 @@
               "winner": "home"
             }
           ]
+        },
+        {
+          "matchId": null,
+          "home": "Upwey South",
+          "away": "Ferntree Gully",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
         }
       ]
     }

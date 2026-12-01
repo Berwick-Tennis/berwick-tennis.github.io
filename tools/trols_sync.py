@@ -150,6 +150,7 @@ def parse_team_fixture(page):
 def parse_results(page):
     """results.php -> [{round, date, matches:[{matchId, home, away, homePts, homeR, homeS, homeG, ...}]}]"""
     out = []
+    rubbers_comp = "<th>R</th>" not in page
     pieces = re.split(r'(<td colspan="\d+" align="left" class="sb">.*?</td>)', page, flags=re.S)
     cur = None
     for p in pieces:
@@ -161,8 +162,14 @@ def parse_results(page):
             continue
         if cur is None:
             continue
-        for row in re.findall(r'<tr valign="middle">(.*?)</tr>', p, re.S):
+        for row in re.findall(r'<tr(?: valign="middle")?>(.*?)</tr>', p, re.S):
+            if "<th" in row:
+                continue
             c = cells(row)
+            special = special_result(row, c, rubbers_comp)
+            if special:
+                out[-1]["matches"].append(special)
+                continue
             mid = re.search(r"open_match\([^,]*,\s*'[^']*',\s*'([^']+)'\)", row)
             vals = [text(x) for x in c]
             if len(vals) == 11:      # Pts R S G | Pts R S G
@@ -181,6 +188,42 @@ def parse_results(page):
                     m[k] = float(v) if "Pts" in k else int(float(v))
             out[-1]["matches"].append(m)
     return [r for r in out if r["matches"]]
+
+
+# WDTA ladder points for matches that weren't played. Singles/Doubles sections: a
+# wash out splits the points 4/4 and a forfeit gives the winner all 8. Rubbers
+# sections play for 10, so a wash out is 5/5 and a forfeit 10/0.
+WASHOUT_PTS = {False: 4.0, True: 5.0}
+FORFEIT_PTS = {False: 8.0, True: 10.0}
+
+
+def special_result(row, c, rubbers_comp):
+    """'Wash Out' / 'Forfeited By' rows on results.php (one colspan cell between the teams)."""
+    if len(c) != 3 or "colspan" not in row:
+        return None
+    home, label, away = (text(x) for x in c)
+    zero = {"homeR": 0, "homeS": 0, "homeG": 0, "awayR": 0, "awayS": 0, "awayG": 0}
+    m = {"matchId": None, "home": home, "away": away, **zero}
+    low = label.lower()
+    if "wash" in low:
+        pts = WASHOUT_PTS[rubbers_comp]
+        return {**m, "homePts": pts, "awayPts": pts, "washout": True}
+    if "forfeit" in low:
+        # "<Home> Forfeited By <Away>": the away team forfeited, home takes the points.
+        # "Forfeited To" (if TROLS ever shows it) means the home team forfeited.
+        home_forfeits = "forfeited to" in low
+        win = FORFEIT_PTS[rubbers_comp]
+        return {**m, "homePts": 0.0 if home_forfeits else win, "awayPts": win if home_forfeits else 0.0,
+                "forfeit": True, "forfeitedBy": home if home_forfeits else away}
+    print(f"  ! unrecognised result row: {home} | {label} | {away}")
+    return None
+
+
+def parse_ladder(page):
+    """ladders.php -> {team: points} (TROLS's official ladder, used as a cross-check)."""
+    rows = re.findall(r'<tr><td[^>]*>((?:(?!</?t[rd]).)*?)</td><td align="right"[^>]*>(-?[\d.]+)</td>'
+                      r'<td align="right"[^>]*>(-?[\d.]+)</td>', page, re.S)
+    return {text(n): float(p) for n, p, _ in rows}
 
 
 def parse_match(page):
@@ -336,6 +379,22 @@ def sync_team(cfg, club_manual, refetch=False):
                 if m.get(k) is None:
                     m[k] = sum(1 for x in m.get("rubbers", []) if x["winner"] == ("home" if k == "homeR" else "away"))
         results.append(rnd)
+
+    # --- cross-check our ladder points (incl. wash outs / forfeits) against TROLS's own ladder
+    try:
+        official = parse_ladder(fetch(f"ladders.php?daytime={DAYTIME}&section={sec}&style="))
+        ours = {}
+        for rnd in results:
+            if not isinstance(rnd["round"], int):
+                continue
+            for m in rnd["matches"]:
+                ours[m["home"]] = ours.get(m["home"], 0) + m["homePts"]
+                ours[m["away"]] = ours.get(m["away"], 0) + m["awayPts"]
+        diffs = [f"{t} {ours.get(t, 0):g} vs TROLS {p:g}" for t, p in official.items() if abs(ours.get(t, 0) - p) > 0.01]
+        if diffs:
+            print(f"  ! {slug}: ladder points differ from TROLS — " + "; ".join(diffs))
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! {slug}: couldn't check the TROLS ladder ({e})")
 
     # --- clubs (venues): keep hand-entered court type / notes
     old_clubs = {c["name"]: c for c in old.get("clubs", [])}

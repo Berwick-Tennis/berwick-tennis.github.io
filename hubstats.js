@@ -15,6 +15,7 @@ function hsCollect(club, teams) {
     const canon = n => alias[n] || n;
     d.results.filter(r => typeof r.round === "number").forEach(r => r.matches.forEach((m, idx) => {
       if (m.home !== "Berwick" && m.away !== "Berwick") return;
+      if (m.washout || m.forfeit) return; // no tennis played
       const s = m.home === "Berwick" ? "home" : "away", o = s === "home" ? "away" : "home";
       const match = { team: t.slug, path: t.path, idx, label: t.label, round: r.round, date: r.date, opp: m[o], home: s === "home",
         us: m[`${s}Pts`], them: m[`${o}Pts`], won: m[`${s}Pts`] > m[`${o}Pts`], rW: m[`${s}R`], rL: m[`${o}R`], gF: m[`${s}G`], gA: m[`${o}G`] };

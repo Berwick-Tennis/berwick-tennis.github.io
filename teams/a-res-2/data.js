@@ -1870,6 +1870,20 @@ window.SITE_DATA = {
           ]
         },
         {
+          "matchId": null,
+          "home": "Centenary Park",
+          "away": "N'hill P'wood White",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        },
+        {
           "matchId": "AP020043",
           "home": "Eildon Park",
           "away": "N'hill P'wood Blue",
@@ -3039,6 +3053,21 @@ window.SITE_DATA = {
       "date": "2026-11-28",
       "matches": [
         {
+          "matchId": null,
+          "home": "N'hill P'wood Blue",
+          "away": "Upwey South",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 8.0,
+          "awayPts": 0.0,
+          "forfeit": true,
+          "forfeitedBy": "Upwey South"
+        },
+        {
           "matchId": "AP020072",
           "home": "Centenary Park",
           "away": "Berwick",
@@ -3151,6 +3180,34 @@ window.SITE_DATA = {
               "winner": "away"
             }
           ]
+        },
+        {
+          "matchId": null,
+          "home": "Eildon Park",
+          "away": "Essex Heights",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
+        },
+        {
+          "matchId": null,
+          "home": "N'hill P'wood White",
+          "away": "Vermont South",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 4.0,
+          "awayPts": 4.0,
+          "washout": true
         }
       ]
     }
