@@ -8,8 +8,8 @@ window.SITE_DATA = {
     "sectionCode": "AP009",
     "teamCode": "AP065",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-12-01",
-    "resultsLoadedFromSite": "1st December 26 @ 08:58:49 PM",
+    "lastUpdated": "2026-12-08",
+    "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP009&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP009&style=",
     "dataPath": "teams/a7/data.json",
@@ -68,7 +68,7 @@ window.SITE_DATA = {
       "courtType": "En-tout-cas (6) + synthetic clay (2)",
       "clubhousePhone": "9758 8709",
       "contactName": "Josh ascar",
-      "contactPhone": "",
+      "contactPhone": "0411 419 203",
       "notes": ""
     },
     {
@@ -78,8 +78,8 @@ window.SITE_DATA = {
       "address": "915 Waverley Road, at Glen Waverley Sports Hub, Glen Waverley",
       "courtType": "Synthetic courts at Monash Tennis Centre (18 courts) — exact type unconfirmed",
       "clubhousePhone": "",
-      "contactName": "Michael Cheng",
-      "contactPhone": "0423 983 207",
+      "contactName": "Daisy Dong",
+      "contactPhone": "0468 885 180",
       "notes": ""
     },
     {
@@ -3322,7 +3322,7 @@ window.SITE_DATA = {
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-12-01",
+    "asOfDate": "2026-12-08",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A 7, from trols.org.au.",
     "rounds": [
       {

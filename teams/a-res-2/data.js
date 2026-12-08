@@ -4,8 +4,8 @@ window.SITE_DATA = {
     "section": "Open Singles/Doubles A Reserve 2",
     "sectionCode": "AP020",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-12-01",
-    "resultsLoadedFromSite": "1st December 26 @ 08:58:49 PM",
+    "lastUpdated": "2026-12-08",
+    "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP020&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP020&style=",
     "archives": [
@@ -3403,7 +3403,7 @@ window.SITE_DATA = {
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-12-01",
+    "asOfDate": "2026-12-08",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A Reserve 2, from trols.org.au.",
     "rounds": [
       {
