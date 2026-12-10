@@ -4286,12 +4286,30 @@ window.SITE_DATA = {
         "status": "out",
         "note": "Not available (told David, 10 Nov)"
       }
+    },
+    "2026-12-12": {
+      "Tom Maloney": {
+        "status": "out",
+        "note": "Filling in for A10 (Vignesh's team) v N'hill P'wood"
+      },
+      "John Keecherer": {
+        "status": "out",
+        "note": "Filling in for Rubbers A1 (Craig's team) v Glen Waverley"
+      }
     }
   },
   "lineups": {
     "2026-10-10": {
       "singles1": "Soe Min Tun",
       "singles2": "John Keecherer",
+      "doubles": [
+        "David Thurmond",
+        "Shannon Watson"
+      ]
+    },
+    "2026-12-12": {
+      "singles1": "Soe Min Tun",
+      "singles2": "David Thurmond",
       "doubles": [
         "David Thurmond",
         "Shannon Watson"

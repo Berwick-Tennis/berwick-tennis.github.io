@@ -379,12 +379,20 @@
           "team": "rubbers-a1",
           "opponent": "Oakleigh",
           "source": "scoresheet"
+        },
+        {
+          "date": "2026-12-12",
+          "round": 9,
+          "team": "rubbers-a1",
+          "opponent": "Glen Waverley",
+          "note": "Filling in for Craig's team (per David, 11 Dec)",
+          "source": "manual"
         }
       ],
       "homeTeam": "a-res-2",
       "homeTeamSource": "scoresheet",
-      "emergencyCount": 1,
-      "emergencyStatus": "ok"
+      "emergencyCount": 2,
+      "emergencyStatus": "warn"
     },
     "Jordan Gunnoo": {
       "name": "Jordan Gunnoo",
@@ -543,12 +551,20 @@
           "team": "a10",
           "opponent": "Langwarrin",
           "source": "scoresheet"
+        },
+        {
+          "date": "2026-12-12",
+          "round": 9,
+          "team": "a10",
+          "opponent": "N'hill P'wood",
+          "note": "Filling in for Vignesh's team (per David, 11 Dec)",
+          "source": "manual"
         }
       ],
       "homeTeam": "a-res-2",
       "homeTeamSource": "scoresheet",
-      "emergencyCount": 1,
-      "emergencyStatus": "ok"
+      "emergencyCount": 2,
+      "emergencyStatus": "warn"
     },
     "Vignesh Pakkiam": {
       "name": "Vignesh Pakkiam",
@@ -567,7 +583,24 @@
   },
   "manual": {
     "playerHomeTeam": {},
-    "emergencies": [],
+    "emergencies": [
+      {
+        "player": "Tom Maloney",
+        "date": "2026-12-12",
+        "round": 9,
+        "team": "a10",
+        "opponent": "N'hill P'wood",
+        "note": "Filling in for Vignesh's team (per David, 11 Dec)"
+      },
+      {
+        "player": "John Keecherer",
+        "date": "2026-12-12",
+        "round": 9,
+        "team": "rubbers-a1",
+        "opponent": "Glen Waverley",
+        "note": "Filling in for Craig's team (per David, 11 Dec)"
+      }
+    ],
     "playerAliases": {},
     "courtTypes": {
       "Arch Brown Reserve, Buchanan Road, Berwick": "Synthetic grass & Plexipave",
