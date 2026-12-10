@@ -8,8 +8,8 @@
     "sectionCode": "AP012",
     "teamCode": "AP089",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-12-08",
-    "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
+    "lastUpdated": "2026-12-10",
+    "resultsLoadedFromSite": "10th December 26 @ 07:33:38 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP012&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP012&style=",
     "dataPath": "teams/a10/data.json",
@@ -146,7 +146,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Vignesh Pakkiam",
-      "played": 5,
+      "played": 6,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -163,7 +163,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Huss Shafai",
-      "played": 4,
+      "played": 5,
       "emergencyApps": 0,
       "order": 2,
       "emergency": false
@@ -3132,6 +3132,368 @@
           "washout": true
         }
       ]
+    },
+    {
+      "round": 8,
+      "date": "2026-12-05",
+      "matches": [
+        {
+          "matchId": null,
+          "home": "Langwarrin",
+          "away": "Wellington",
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 0,
+          "homePts": 8.0,
+          "awayPts": 0.0,
+          "forfeit": true,
+          "forfeitedBy": "Wellington"
+        },
+        {
+          "matchId": "AP012082",
+          "home": "Burwood",
+          "away": "Mayfield Park Blue",
+          "homePts": 6.0,
+          "homeR": 2,
+          "homeS": 4,
+          "homeG": 30,
+          "awayPts": 3.0,
+          "awayR": 1,
+          "awayS": 3,
+          "awayG": 23,
+          "homePlayers": [
+            "Brendon Deng",
+            "Sudhansu Barkataki"
+          ],
+          "awayPlayers": [
+            "Henry Wilde",
+            "No Player 2",
+            "Brad Hasler"
+          ],
+          "homePositions": {
+            "Brendon Deng": 1,
+            "Sudhansu Barkataki": 2
+          },
+          "awayPositions": {
+            "Henry Wilde": 1,
+            "No Player 2": 2,
+            "Brad Hasler": 3
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Henry Wilde",
+            "Brad Hasler"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Brendon Deng"
+              ],
+              "awayPlayers": [
+                "Henry Wilde"
+              ],
+              "sets": [
+                [
+                  2,
+                  6
+                ],
+                [
+                  6,
+                  4
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 14,
+              "awayGames": 11,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Sudhansu Barkataki"
+              ],
+              "awayPlayers": [
+                "No Player 2"
+              ],
+              "sets": [
+                [
+                  6,
+                  0
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 0,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Brendon Deng",
+                "Sudhansu Barkataki"
+              ],
+              "awayPlayers": [
+                "Henry Wilde",
+                "Brad Hasler"
+              ],
+              "sets": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 4,
+              "awayGames": 12,
+              "winner": "away"
+            }
+          ]
+        },
+        {
+          "matchId": "AP012083",
+          "home": "Berwick",
+          "away": "Mayfield Park Red",
+          "homePts": 8.0,
+          "homeR": 3,
+          "homeS": 6,
+          "homeG": 37,
+          "awayPts": 0.0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 20,
+          "homePlayers": [
+            "Vignesh Pakkiam",
+            "Huss Shafai"
+          ],
+          "awayPlayers": [
+            "Daniel Baroudi",
+            "Leigh Webster"
+          ],
+          "homePositions": {
+            "Vignesh Pakkiam": 1,
+            "Huss Shafai": 2
+          },
+          "awayPositions": {
+            "Daniel Baroudi": 1,
+            "Leigh Webster": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Vignesh Pakkiam"
+              ],
+              "awayPlayers": [
+                "Daniel Baroudi"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 6,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Huss Shafai"
+              ],
+              "awayPlayers": [
+                "Leigh Webster"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 5,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Vignesh Pakkiam",
+                "Huss Shafai"
+              ],
+              "awayPlayers": [
+                "Daniel Baroudi",
+                "Leigh Webster"
+              ],
+              "sets": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  7,
+                  5
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 13,
+              "awayGames": 9,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP012084",
+          "home": "MCC Glen Iris",
+          "away": "N'hill P'wood",
+          "homePts": 6.0,
+          "homeR": 2,
+          "homeS": 4,
+          "homeG": 28,
+          "awayPts": 2.0,
+          "awayR": 1,
+          "awayS": 2,
+          "awayG": 25,
+          "homePlayers": [
+            "Tihana Razumic",
+            "Martin Wollin"
+          ],
+          "awayPlayers": [
+            "Dao Trinh",
+            "Tom Wood"
+          ],
+          "homePositions": {
+            "Tihana Razumic": 1,
+            "Martin Wollin": 2
+          },
+          "awayPositions": {
+            "Dao Trinh": 1,
+            "Tom Wood": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Tom Wood"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Tihana Razumic"
+              ],
+              "awayPlayers": [
+                "Dao Trinh"
+              ],
+              "sets": [
+                [
+                  7,
+                  6
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 13,
+              "awayGames": 9,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Martin Wollin"
+              ],
+              "awayPlayers": [
+                "Tom Wood"
+              ],
+              "sets": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 3,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Tihana Razumic",
+                "Martin Wollin"
+              ],
+              "awayPlayers": [
+                "Dao Trinh",
+                "Tom Wood"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 4,
+              "winner": "home"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3140,7 +3502,7 @@
         "name": "Dao Trinh",
         "order": 1,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Max Nguyen",
@@ -3164,7 +3526,7 @@
         "name": "Tom Wood",
         "order": null,
         "emergency": true,
-        "played": 4
+        "played": 5
       }
     ],
     "Mayfield Park Red": [
@@ -3172,13 +3534,13 @@
         "name": "Daniel Baroudi",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Leigh Webster",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Sanjeet Mirihipeena",
@@ -3222,13 +3584,13 @@
         "name": "Brendon Deng",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Sudhansu Barkataki",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       }
     ],
     "MCC Glen Iris": [
@@ -3239,13 +3601,13 @@
         "played": 5
       },
       {
-        "name": "Martin Wollin",
-        "order": 2,
+        "name": "Tihana Razumic",
+        "order": 1,
         "emergency": false,
-        "played": 3
+        "played": 5
       },
       {
-        "name": "Tihana Razumic",
+        "name": "Martin Wollin",
         "order": 2,
         "emergency": false,
         "played": 4
@@ -3317,6 +3679,18 @@
         "played": 2
       },
       {
+        "name": "No Player 2",
+        "order": 2,
+        "emergency": false,
+        "played": 1
+      },
+      {
+        "name": "Brad Hasler",
+        "order": null,
+        "emergency": true,
+        "played": 1
+      },
+      {
         "name": "Daniel Baroudi",
         "order": null,
         "emergency": true,
@@ -3330,6 +3704,12 @@
       },
       {
         "name": "Guillermo Machuca",
+        "order": null,
+        "emergency": true,
+        "played": 1
+      },
+      {
+        "name": "Henry Wilde",
         "order": null,
         "emergency": true,
         "played": 1
@@ -3349,7 +3729,7 @@
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-10",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A 10, from trols.org.au.",
     "rounds": [
       {

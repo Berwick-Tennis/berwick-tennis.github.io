@@ -8,8 +8,8 @@
     "sectionCode": "AP031",
     "teamCode": "AP241",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-12-08",
-    "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
+    "lastUpdated": "2026-12-10",
+    "resultsLoadedFromSite": "10th December 26 @ 07:33:38 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP031&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP031&style=",
     "dataPath": "teams/b2/data.json",
@@ -146,7 +146,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Ethan Van Weeghel",
-      "played": 5,
+      "played": 6,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -163,7 +163,7 @@
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Declan Pope",
-      "played": 4,
+      "played": 5,
       "emergencyApps": 0,
       "order": 2,
       "emergency": false
@@ -3073,6 +3073,474 @@
           "washout": true
         }
       ]
+    },
+    {
+      "round": 8,
+      "date": "2026-12-05",
+      "matches": [
+        {
+          "matchId": "AP031081",
+          "home": "Legend Park Yellow",
+          "away": "Narre Warren Green",
+          "homePts": 7.0,
+          "homeR": 2,
+          "homeS": 5,
+          "homeG": 34,
+          "awayPts": 2.0,
+          "awayR": 1,
+          "awayS": 2,
+          "awayG": 23,
+          "homePlayers": [
+            "Aditi Gunturu",
+            "Sulagna Ghosal",
+            "Lara Dumsday"
+          ],
+          "awayPlayers": [
+            "Matin Rezaei",
+            "Rajeev Nair",
+            "Harry Aulaku"
+          ],
+          "homePositions": {
+            "Aditi Gunturu": 1,
+            "Sulagna Ghosal": 2,
+            "Lara Dumsday": 3
+          },
+          "awayPositions": {
+            "Matin Rezaei": 1,
+            "Rajeev Nair": 2,
+            "Harry Aulaku": 3
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Harry Aulaku"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Aditi Gunturu"
+              ],
+              "awayPlayers": [
+                "Matin Rezaei"
+              ],
+              "sets": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "homeSets": 1,
+              "awaySets": 2,
+              "homeGames": 10,
+              "awayGames": 14,
+              "winner": "away"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Sulagna Ghosal"
+              ],
+              "awayPlayers": [
+                "Rajeev Nair"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 6,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Aditi Gunturu",
+                "Lara Dumsday"
+              ],
+              "awayPlayers": [
+                "Rajeev Nair",
+                "Harry Aulaku"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 3,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP031082",
+          "home": "Berwick",
+          "away": "St. Paul Apostle",
+          "homePts": 0.0,
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 17,
+          "awayPts": 8.0,
+          "awayR": 3,
+          "awayS": 6,
+          "awayG": 37,
+          "homePlayers": [
+            "Ethan Van Weeghel",
+            "Declan Pope"
+          ],
+          "awayPlayers": [
+            "Isaiah Boltadzijah",
+            "Maddox Scerri"
+          ],
+          "homePositions": {
+            "Ethan Van Weeghel": 1,
+            "Declan Pope": 2
+          },
+          "awayPositions": {
+            "Isaiah Boltadzijah": 1,
+            "Maddox Scerri": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Ethan Van Weeghel"
+              ],
+              "awayPlayers": [
+                "Isaiah Boltadzijah"
+              ],
+              "sets": [
+                [
+                  6,
+                  7
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 9,
+              "awayGames": 13,
+              "winner": "away"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Declan Pope"
+              ],
+              "awayPlayers": [
+                "Maddox Scerri"
+              ],
+              "sets": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  1,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 2,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Ethan Van Weeghel",
+                "Declan Pope"
+              ],
+              "awayPlayers": [
+                "Isaiah Boltadzijah",
+                "Maddox Scerri"
+              ],
+              "sets": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 6,
+              "awayGames": 12,
+              "winner": "away"
+            }
+          ]
+        },
+        {
+          "matchId": "AP031083",
+          "home": "Pakenham",
+          "away": "Endeavour Hills",
+          "homePts": 8.0,
+          "homeR": 3,
+          "homeS": 6,
+          "homeG": 37,
+          "awayPts": 1.0,
+          "awayR": 0,
+          "awayS": 1,
+          "awayG": 18,
+          "homePlayers": [
+            "Ameer Diwan",
+            "Chaminda Thambawita",
+            "Leo Maldi"
+          ],
+          "awayPlayers": [
+            "Caleb Cervenjak",
+            "Danny Hae Hae"
+          ],
+          "homePositions": {
+            "Ameer Diwan": 1,
+            "Chaminda Thambawita": 2,
+            "Leo Maldi": 3
+          },
+          "awayPositions": {
+            "Caleb Cervenjak": 1,
+            "Danny Hae Hae": 2
+          },
+          "homeEmergencies": [
+            "Ameer Diwan"
+          ],
+          "awayEmergencies": [
+            "Danny Hae Hae"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Ameer Diwan"
+              ],
+              "awayPlayers": [
+                "Caleb Cervenjak"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 13,
+              "awayGames": 12,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Chaminda Thambawita"
+              ],
+              "awayPlayers": [
+                "Danny Hae Hae"
+              ],
+              "sets": [
+                [
+                  6,
+                  0
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 1,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Chaminda Thambawita",
+                "Leo Maldi"
+              ],
+              "awayPlayers": [
+                "Caleb Cervenjak",
+                "Danny Hae Hae"
+              ],
+              "sets": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 5,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP031084",
+          "home": "Narre Warren Gold",
+          "away": "Legend Park Green",
+          "homePts": 6.0,
+          "homeR": 2,
+          "homeS": 4,
+          "homeG": 29,
+          "awayPts": 2.0,
+          "awayR": 1,
+          "awayS": 2,
+          "awayG": 27,
+          "homePlayers": [
+            "Luke Engler",
+            "Brandon Allen",
+            "Kim Sherlock"
+          ],
+          "awayPlayers": [
+            "Nariman Rezaie",
+            "Shreyans Jains"
+          ],
+          "homePositions": {
+            "Luke Engler": 1,
+            "Brandon Allen": 2,
+            "Kim Sherlock": 3
+          },
+          "awayPositions": {
+            "Nariman Rezaie": 1,
+            "Shreyans Jains": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Luke Engler"
+              ],
+              "awayPlayers": [
+                "Nariman Rezaie"
+              ],
+              "sets": [
+                [
+                  7,
+                  5
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 13,
+              "awayGames": 9,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Brandon Allen"
+              ],
+              "awayPlayers": [
+                "Shreyans Jains"
+              ],
+              "sets": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 4,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Luke Engler",
+                "Kim Sherlock"
+              ],
+              "awayPlayers": [
+                "Nariman Rezaie",
+                "Shreyans Jains"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 6,
+              "winner": "home"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3081,7 +3549,7 @@
         "name": "Nariman Rezaie",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "David Hu",
@@ -3093,7 +3561,7 @@
         "name": "Shreyans Jains",
         "order": 2,
         "emergency": false,
-        "played": 6
+        "played": 7
       }
     ],
     "Endeavour Hills": [
@@ -3101,7 +3569,7 @@
         "name": "Caleb Cervenjak",
         "order": 1,
         "emergency": false,
-        "played": 6
+        "played": 7
       },
       {
         "name": "Aiyaz Koya",
@@ -3111,6 +3579,12 @@
       },
       {
         "name": "Adam Aiyaz",
+        "order": null,
+        "emergency": true,
+        "played": 1
+      },
+      {
+        "name": "Danny Hae Hae",
         "order": null,
         "emergency": true,
         "played": 1
@@ -3127,19 +3601,19 @@
         "name": "Kim Sherlock",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Luke Engler",
         "order": 1,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Brandon Allen",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       }
     ],
     "Pakenham": [
@@ -3147,13 +3621,19 @@
         "name": "Leo Maldi",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Chaminda Thambawita",
         "order": 2,
         "emergency": false,
-        "played": 6
+        "played": 7
+      },
+      {
+        "name": "Ameer Diwan",
+        "order": null,
+        "emergency": true,
+        "played": 1
       },
       {
         "name": "Fabin Kallarakkal",
@@ -3179,19 +3659,19 @@
         "name": "Aditi Gunturu",
         "order": 1,
         "emergency": false,
-        "played": 6
+        "played": 7
       },
       {
         "name": "Lara Dumsday",
         "order": 1,
         "emergency": false,
-        "played": 6
+        "played": 7
       },
       {
         "name": "Sulagna Ghosal",
         "order": 2,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Carrera Kanhalikham",
@@ -3205,13 +3685,13 @@
         "name": "Matin Rezaei",
         "order": 1,
         "emergency": false,
-        "played": 1
+        "played": 2
       },
       {
         "name": "Rajeev Nair",
         "order": 2,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Aarav Nair",
@@ -3223,7 +3703,7 @@
         "name": "Harry Aulaku",
         "order": null,
         "emergency": true,
-        "played": 2
+        "played": 3
       },
       {
         "name": "Mahad Zaidi",
@@ -3237,7 +3717,7 @@
         "name": "Isaiah Boltadzijah",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Jalishan Jesusskanna",
@@ -3255,7 +3735,7 @@
         "name": "Maddox Scerri",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Marlan Wickramasinghe",
@@ -3266,7 +3746,7 @@
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-10",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles B 2, from trols.org.au.",
     "rounds": [
       {

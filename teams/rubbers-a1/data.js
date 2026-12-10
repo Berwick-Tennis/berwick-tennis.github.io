@@ -8,8 +8,8 @@ window.SITE_DATA = {
     "sectionCode": "AP034",
     "teamCode": "AP265",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-12-08",
-    "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
+    "lastUpdated": "2026-12-10",
+    "resultsLoadedFromSite": "10th December 26 @ 07:33:38 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP034&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP034&style=",
     "dataPath": "teams/rubbers-a1/data.json",
@@ -98,7 +98,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Eric Castricum",
-      "played": 2,
+      "played": 3,
       "emergencyApps": 0,
       "order": 3,
       "emergency": false
@@ -132,7 +132,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "James Southey",
-      "played": 1,
+      "played": 2,
       "emergencyApps": 0,
       "order": 3,
       "emergency": false
@@ -183,8 +183,8 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Andrew Diakoff",
-      "played": 1,
-      "emergencyApps": 1,
+      "played": 2,
+      "emergencyApps": 2,
       "order": null,
       "emergency": true
     },
@@ -217,6 +217,23 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "David Thurmond",
+      "played": 1,
+      "emergencyApps": 1,
+      "order": null,
+      "emergency": true
+    },
+    {
+      "mobile": "",
+      "email": "",
+      "gender": "",
+      "dob": "",
+      "grade": "",
+      "utrId": null,
+      "utrSingles": null,
+      "utrSinglesReliability": null,
+      "utrDoubles": null,
+      "utrDoublesReliability": null,
+      "name": "John Keecherer",
       "played": 1,
       "emergencyApps": 1,
       "order": null,
@@ -2363,6 +2380,336 @@ window.SITE_DATA = {
           "washout": true
         }
       ]
+    },
+    {
+      "round": 8,
+      "date": "2026-12-05",
+      "matches": [
+        {
+          "matchId": "AP034081",
+          "home": "Glen Waverley",
+          "away": "Glenvale",
+          "homePts": 5.0,
+          "homeS": 5,
+          "homeG": 58,
+          "homeR": 2,
+          "awayPts": 8.0,
+          "awayS": 6,
+          "awayG": 61,
+          "awayR": 2,
+          "homePlayers": [
+            "David Black",
+            "Tim Chrisfield",
+            "Rob Black",
+            "Adrian Hillier",
+            "Ian Archbold"
+          ],
+          "awayPlayers": [
+            "Steven Brown",
+            "Felix Fung",
+            "Dave Kuang",
+            "Savio Pereira"
+          ],
+          "homePositions": {
+            "David Black": 1,
+            "Tim Chrisfield": 2,
+            "Rob Black": 3,
+            "Adrian Hillier": 4,
+            "Ian Archbold": 5
+          },
+          "awayPositions": {
+            "Steven Brown": 1,
+            "Felix Fung": 2,
+            "Dave Kuang": 3,
+            "Savio Pereira": 4
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Felix Fung"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "doubles",
+              "homePlayers": [
+                "David Black",
+                "Tim Chrisfield"
+              ],
+              "awayPlayers": [
+                "Steven Brown",
+                "Felix Fung"
+              ],
+              "sets": [
+                [
+                  4,
+                  6
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 7,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 2,
+              "type": "doubles",
+              "homePlayers": [
+                "Rob Black",
+                "Adrian Hillier"
+              ],
+              "awayPlayers": [
+                "Dave Kuang",
+                "Savio Pereira"
+              ],
+              "sets": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  6,
+                  7
+                ]
+              ],
+              "homeSets": 1,
+              "awaySets": 2,
+              "homeGames": 18,
+              "awayGames": 18,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "David Black",
+                "Rob Black"
+              ],
+              "awayPlayers": [
+                "Steven Brown",
+                "Dave Kuang"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 14,
+              "awayGames": 14,
+              "winner": "home"
+            },
+            {
+              "rubber": 4,
+              "type": "doubles",
+              "homePlayers": [
+                "Tim Chrisfield",
+                "Ian Archbold"
+              ],
+              "awayPlayers": [
+                "Felix Fung",
+                "Savio Pereira"
+              ],
+              "sets": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 19,
+              "awayGames": 17,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP034082",
+          "home": "Berwick",
+          "away": "Oakleigh",
+          "homePts": 8.0,
+          "homeS": 6,
+          "homeG": 50,
+          "homeR": 3,
+          "awayPts": 3.0,
+          "awayS": 3,
+          "awayG": 38,
+          "awayR": 1,
+          "homePlayers": [
+            "Andrew Diakoff",
+            "James Southey",
+            "Eric Castricum",
+            "John Keecherer"
+          ],
+          "awayPlayers": [
+            "Michael Chapman",
+            "Lisa Newman",
+            "Laura Rabinovich",
+            "Emily Van Dijk"
+          ],
+          "homePositions": {
+            "Andrew Diakoff": 1,
+            "James Southey": 2,
+            "Eric Castricum": 3,
+            "John Keecherer": 4
+          },
+          "awayPositions": {
+            "Michael Chapman": 1,
+            "Lisa Newman": 2,
+            "Laura Rabinovich": 3,
+            "Emily Van Dijk": 4
+          },
+          "homeEmergencies": [
+            "Andrew Diakoff",
+            "John Keecherer"
+          ],
+          "awayEmergencies": [
+            "Michael Chapman",
+            "Lisa Newman"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "doubles",
+              "homePlayers": [
+                "Andrew Diakoff",
+                "James Southey"
+              ],
+              "awayPlayers": [
+                "Michael Chapman",
+                "Lisa Newman"
+              ],
+              "sets": [
+                [
+                  4,
+                  6
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 8,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 2,
+              "type": "doubles",
+              "homePlayers": [
+                "Eric Castricum",
+                "John Keecherer"
+              ],
+              "awayPlayers": [
+                "Laura Rabinovich",
+                "Emily Van Dijk"
+              ],
+              "sets": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 13,
+              "awayGames": 10,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Andrew Diakoff",
+                "John Keecherer"
+              ],
+              "awayPlayers": [
+                "Lisa Newman",
+                "Emily Van Dijk"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 2,
+              "winner": "home"
+            },
+            {
+              "rubber": 4,
+              "type": "doubles",
+              "homePlayers": [
+                "James Southey",
+                "Eric Castricum"
+              ],
+              "awayPlayers": [
+                "Michael Chapman",
+                "Laura Rabinovich"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 17,
+              "awayGames": 14,
+              "winner": "home"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -2377,7 +2724,7 @@ window.SITE_DATA = {
         "name": "Laura Rabinovich",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Ola Luczak",
@@ -2389,7 +2736,7 @@ window.SITE_DATA = {
         "name": "Emily Van Dijk",
         "order": 4,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Catherine White",
@@ -2422,10 +2769,16 @@ window.SITE_DATA = {
         "played": 1
       },
       {
+        "name": "Lisa Newman",
+        "order": null,
+        "emergency": true,
+        "played": 1
+      },
+      {
         "name": "Michael Chapman",
         "order": null,
         "emergency": true,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Noel Annakis",
@@ -2439,25 +2792,25 @@ window.SITE_DATA = {
         "name": "David Black",
         "order": 1,
         "emergency": false,
-        "played": 5
-      },
-      {
-        "name": "Rob Black",
-        "order": 1,
-        "emergency": false,
         "played": 6
       },
       {
-        "name": "Adrian Hillier",
-        "order": 2,
+        "name": "Rob Black",
+        "order": 3,
         "emergency": false,
-        "played": 5
+        "played": 7
       },
       {
         "name": "Tim Chrisfield",
         "order": 3,
         "emergency": false,
-        "played": 4
+        "played": 5
+      },
+      {
+        "name": "Adrian Hillier",
+        "order": 4,
+        "emergency": false,
+        "played": 6
       },
       {
         "name": "Stephen Nicholson",
@@ -2469,7 +2822,7 @@ window.SITE_DATA = {
         "name": "Ian Archbold",
         "order": 5,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Paul Roe",
@@ -2483,13 +2836,13 @@ window.SITE_DATA = {
         "name": "Dave Kuang",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Steven Brown",
-        "order": 2,
+        "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Marc Pereira",
@@ -2501,13 +2854,13 @@ window.SITE_DATA = {
         "name": "Savio Pereira",
         "order": 4,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Felix Fung",
         "order": null,
         "emergency": true,
-        "played": 2
+        "played": 3
       },
       {
         "name": "Jono Eneuers",
@@ -2536,7 +2889,7 @@ window.SITE_DATA = {
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-10",
     "note": "Full fixture for all 4 teams in Open Rubbers A 1, from trols.org.au.",
     "rounds": [
       {

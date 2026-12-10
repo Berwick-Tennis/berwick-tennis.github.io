@@ -8,8 +8,8 @@ window.SITE_DATA = {
     "sectionCode": "AP015",
     "teamCode": "AP113",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-12-08",
-    "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
+    "lastUpdated": "2026-12-10",
+    "resultsLoadedFromSite": "10th December 26 @ 07:33:38 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP015&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP015&style=",
     "dataPath": "teams/a13/data.json",
@@ -146,7 +146,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Simranjeev Chawla",
-      "played": 6,
+      "played": 7,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -163,7 +163,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Justin Herrmann",
-      "played": 5,
+      "played": 6,
       "emergencyApps": 0,
       "order": 2,
       "emergency": false
@@ -3271,6 +3271,479 @@ window.SITE_DATA = {
           "washout": true
         }
       ]
+    },
+    {
+      "round": 8,
+      "date": "2026-12-05",
+      "matches": [
+        {
+          "matchId": "AP015081",
+          "home": "Pakenham",
+          "away": "Knox City",
+          "homePts": 7.0,
+          "homeR": 2,
+          "homeS": 5,
+          "homeG": 46,
+          "awayPts": 4.0,
+          "awayR": 1,
+          "awayS": 4,
+          "awayG": 44,
+          "homePlayers": [
+            "Eshan Shankar",
+            "Noah Powe",
+            "Luke Aungier"
+          ],
+          "awayPlayers": [
+            "Zaki Sharestani",
+            "Noah Sharestani"
+          ],
+          "homePositions": {
+            "Eshan Shankar": 1,
+            "Noah Powe": 2,
+            "Luke Aungier": 3
+          },
+          "awayPositions": {
+            "Zaki Sharestani": 1,
+            "Noah Sharestani": 2
+          },
+          "homeEmergencies": [
+            "Noah Powe",
+            "Luke Aungier"
+          ],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Eshan Shankar"
+              ],
+              "awayPlayers": [
+                "Zaki Sharestani"
+              ],
+              "sets": [
+                [
+                  4,
+                  6
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 16,
+              "awayGames": 8,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Noah Powe"
+              ],
+              "awayPlayers": [
+                "Noah Sharestani"
+              ],
+              "sets": [
+                [
+                  7,
+                  6
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  0,
+                  6
+                ]
+              ],
+              "homeSets": 1,
+              "awaySets": 2,
+              "homeGames": 11,
+              "awayGames": 18,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Eshan Shankar",
+                "Luke Aungier"
+              ],
+              "awayPlayers": [
+                "Zaki Sharestani",
+                "Noah Sharestani"
+              ],
+              "sets": [
+                [
+                  7,
+                  6
+                ],
+                [
+                  5,
+                  7
+                ],
+                [
+                  7,
+                  5
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 19,
+              "awayGames": 18,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP015082",
+          "home": "W'Lane Mulgrave",
+          "away": "Oakleigh",
+          "homePts": 5.0,
+          "homeR": 1,
+          "homeS": 2,
+          "homeG": 15,
+          "awayPts": 4.0,
+          "awayR": 0,
+          "awayS": 1,
+          "awayG": 11,
+          "homePlayers": [
+            "Steve Mastropolous",
+            "Filippos Symeonidis-Syvridis"
+          ],
+          "awayPlayers": [
+            "Rushi Raparel",
+            "Anusheyan Raveendiran",
+            "Chris Kalaitzis"
+          ],
+          "homePositions": {
+            "Steve Mastropolous": 1,
+            "Filippos Symeonidis-Syvridis": 2
+          },
+          "awayPositions": {
+            "Rushi Raparel": 1,
+            "Anusheyan Raveendiran": 2,
+            "Chris Kalaitzis": 3
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Steve Mastropolous"
+              ],
+              "awayPlayers": [
+                "Rushi Raparel"
+              ],
+              "sets": [],
+              "homeSets": 0,
+              "awaySets": 0,
+              "homeGames": 0,
+              "awayGames": 0,
+              "winner": "away",
+              "incomplete": true
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Filippos Symeonidis-Syvridis"
+              ],
+              "awayPlayers": [
+                "Anusheyan Raveendiran"
+              ],
+              "sets": [],
+              "homeSets": 0,
+              "awaySets": 0,
+              "homeGames": 0,
+              "awayGames": 0,
+              "winner": "away",
+              "incomplete": true
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Steve Mastropolous",
+                "Filippos Symeonidis-Syvridis"
+              ],
+              "awayPlayers": [
+                "Rushi Raparel",
+                "Chris Kalaitzis"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 15,
+              "awayGames": 11,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP015083",
+          "home": "Eley Park",
+          "away": "Hampton Park",
+          "homePts": 7.0,
+          "homeR": 2,
+          "homeS": 5,
+          "homeG": 34,
+          "awayPts": 2.0,
+          "awayR": 1,
+          "awayS": 2,
+          "awayG": 30,
+          "homePlayers": [
+            "Mingyu Liu",
+            "Chen Li",
+            "Song Song"
+          ],
+          "awayPlayers": [
+            "Peter Halat",
+            "Denesh Balendra",
+            "Rod Leplastrier"
+          ],
+          "homePositions": {
+            "Mingyu Liu": 1,
+            "Chen Li": 2,
+            "Song Song": 3
+          },
+          "awayPositions": {
+            "Peter Halat": 1,
+            "Denesh Balendra": 2,
+            "Rod Leplastrier": 3
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Mingyu Liu"
+              ],
+              "awayPlayers": [
+                "Peter Halat"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 6,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Chen Li"
+              ],
+              "awayPlayers": [
+                "Denesh Balendra"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 6,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Chen Li",
+                "Song Song"
+              ],
+              "awayPlayers": [
+                "Denesh Balendra",
+                "Rod Leplastrier"
+              ],
+              "sets": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  7,
+                  6
+                ],
+                [
+                  0,
+                  6
+                ]
+              ],
+              "homeSets": 1,
+              "awaySets": 2,
+              "homeGames": 10,
+              "awayGames": 18,
+              "winner": "away"
+            }
+          ]
+        },
+        {
+          "matchId": "AP015084",
+          "home": "N'hill P'wood",
+          "away": "Berwick",
+          "homePts": 2.0,
+          "homeR": 0,
+          "homeS": 2,
+          "homeG": 32,
+          "awayPts": 8.0,
+          "awayR": 3,
+          "awayS": 6,
+          "awayG": 45,
+          "homePlayers": [
+            "Nanda Jiang",
+            "Andy Duan",
+            "Senon Rajapaksa"
+          ],
+          "awayPlayers": [
+            "Simranjeev Chawla",
+            "Justin Herrmann"
+          ],
+          "homePositions": {
+            "Nanda Jiang": 1,
+            "Andy Duan": 2,
+            "Senon Rajapaksa": 3
+          },
+          "awayPositions": {
+            "Simranjeev Chawla": 1,
+            "Justin Herrmann": 2
+          },
+          "homeEmergencies": [
+            "Senon Rajapaksa"
+          ],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Nanda Jiang"
+              ],
+              "awayPlayers": [
+                "Simranjeev Chawla"
+              ],
+              "sets": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "homeSets": 1,
+              "awaySets": 2,
+              "homeGames": 14,
+              "awayGames": 16,
+              "winner": "away"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Andy Duan"
+              ],
+              "awayPlayers": [
+                "Justin Herrmann"
+              ],
+              "sets": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  6,
+                  4
+                ],
+                [
+                  5,
+                  7
+                ]
+              ],
+              "homeSets": 1,
+              "awaySets": 2,
+              "homeGames": 14,
+              "awayGames": 17,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Nanda Jiang",
+                "Senon Rajapaksa"
+              ],
+              "awayPlayers": [
+                "Simranjeev Chawla",
+                "Justin Herrmann"
+              ],
+              "sets": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  1,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 4,
+              "awayGames": 12,
+              "winner": "away"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3279,19 +3752,19 @@ window.SITE_DATA = {
         "name": "Peter Halat",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Denesh Balendra",
         "order": 2,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Rod Leplastrier",
         "order": 3,
         "emergency": false,
-        "played": 5
+        "played": 6
       }
     ],
     "W'Lane Mulgrave": [
@@ -3299,13 +3772,13 @@ window.SITE_DATA = {
         "name": "Steve Mastropolous",
         "order": 1,
         "emergency": false,
-        "played": 6
+        "played": 7
       },
       {
         "name": "Filippos Symeonidis-Syvridis",
         "order": 2,
         "emergency": false,
-        "played": 6
+        "played": 7
       }
     ],
     "N'hill P'wood": [
@@ -3313,19 +3786,19 @@ window.SITE_DATA = {
         "name": "Andy Duan",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Nanda Jiang",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Senon Rajapaksa",
         "order": null,
         "emergency": true,
-        "played": 4
+        "played": 5
       }
     ],
     "Eley Park": [
@@ -3333,13 +3806,13 @@ window.SITE_DATA = {
         "name": "Chen Li",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Mingyu Liu",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Neo Liang",
@@ -3351,7 +3824,7 @@ window.SITE_DATA = {
         "name": "Song Song",
         "order": 3,
         "emergency": false,
-        "played": 2
+        "played": 3
       },
       {
         "name": "Evan He",
@@ -3383,10 +3856,16 @@ window.SITE_DATA = {
         "name": "Eshan Shankar",
         "order": 2,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Luke Aungier",
+        "order": null,
+        "emergency": true,
+        "played": 2
+      },
+      {
+        "name": "Noah Powe",
         "order": null,
         "emergency": true,
         "played": 1
@@ -3397,13 +3876,13 @@ window.SITE_DATA = {
         "name": "Noah Sharestani",
         "order": 1,
         "emergency": false,
-        "played": 6
+        "played": 7
       },
       {
         "name": "Zaki Sharestani",
         "order": 3,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Abel Sharestani",
@@ -3429,7 +3908,7 @@ window.SITE_DATA = {
         "name": "Rushi Raparel",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Rushi Ruparal",
@@ -3441,13 +3920,13 @@ window.SITE_DATA = {
         "name": "Anusheyan Raveendiran",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Chris Kalaitzis",
         "order": 2,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Hari Babu",
@@ -3458,7 +3937,7 @@ window.SITE_DATA = {
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-10",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A 13, from trols.org.au.",
     "rounds": [
       {

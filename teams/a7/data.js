@@ -8,8 +8,8 @@ window.SITE_DATA = {
     "sectionCode": "AP009",
     "teamCode": "AP065",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-12-08",
-    "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
+    "lastUpdated": "2026-12-10",
+    "resultsLoadedFromSite": "10th December 26 @ 07:33:38 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP009&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP009&style=",
     "dataPath": "teams/a7/data.json",
@@ -146,7 +146,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Joseph Hovens",
-      "played": 5,
+      "played": 6,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -163,7 +163,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Chung Tan",
-      "played": 6,
+      "played": 7,
       "emergencyApps": 0,
       "order": 2,
       "emergency": false
@@ -3123,6 +3123,480 @@ window.SITE_DATA = {
           "washout": true
         }
       ]
+    },
+    {
+      "round": 8,
+      "date": "2026-12-05",
+      "matches": [
+        {
+          "matchId": "AP009081",
+          "home": "N'hill P'wood",
+          "away": "Upwey South",
+          "homePts": 0.0,
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 6,
+          "awayPts": 8.0,
+          "awayR": 3,
+          "awayS": 6,
+          "awayG": 36,
+          "homePlayers": [
+            "Patrick Beraun",
+            "Jasmine Hassan"
+          ],
+          "awayPlayers": [
+            "Mitch Webster",
+            "Brodie McIntosh"
+          ],
+          "homePositions": {
+            "Patrick Beraun": 1,
+            "Jasmine Hassan": 2
+          },
+          "awayPositions": {
+            "Mitch Webster": 1,
+            "Brodie McIntosh": 2
+          },
+          "homeEmergencies": [
+            "Jasmine Hassan"
+          ],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Patrick Beraun"
+              ],
+              "awayPlayers": [
+                "Mitch Webster"
+              ],
+              "sets": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  1,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 2,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Jasmine Hassan"
+              ],
+              "awayPlayers": [
+                "Brodie McIntosh"
+              ],
+              "sets": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 1,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Patrick Beraun",
+                "Jasmine Hassan"
+              ],
+              "awayPlayers": [
+                "Mitch Webster",
+                "Brodie McIntosh"
+              ],
+              "sets": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 3,
+              "awayGames": 12,
+              "winner": "away"
+            }
+          ]
+        },
+        {
+          "matchId": "AP009082",
+          "home": "Glenvale",
+          "away": "Doveton",
+          "homePts": 8.0,
+          "homeR": 3,
+          "homeS": 6,
+          "homeG": 54,
+          "awayPts": 3.0,
+          "awayR": 0,
+          "awayS": 3,
+          "awayG": 40,
+          "homePlayers": [
+            "Cheniru Madapatha",
+            "Lachlan Newby",
+            "Lucas Fang"
+          ],
+          "awayPlayers": [
+            "Arian Bagaric",
+            "Filip Pejic"
+          ],
+          "homePositions": {
+            "Cheniru Madapatha": 1,
+            "Lachlan Newby": 2,
+            "Lucas Fang": 3
+          },
+          "awayPositions": {
+            "Arian Bagaric": 1,
+            "Filip Pejic": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Filip Pejic"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Cheniru Madapatha"
+              ],
+              "awayPlayers": [
+                "Arian Bagaric"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 19,
+              "awayGames": 15,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Lachlan Newby"
+              ],
+              "awayPlayers": [
+                "Filip Pejic"
+              ],
+              "sets": [
+                [
+                  4,
+                  6
+                ],
+                [
+                  6,
+                  0
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 16,
+              "awayGames": 10,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Lachlan Newby",
+                "Lucas Fang"
+              ],
+              "awayPlayers": [
+                "Arian Bagaric",
+                "Filip Pejic"
+              ],
+              "sets": [
+                [
+                  6,
+                  7
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 19,
+              "awayGames": 15,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP009083",
+          "home": "Berwick",
+          "away": "Ferntree Gully",
+          "homePts": 6.0,
+          "homeR": 2,
+          "homeS": 4,
+          "homeG": 36,
+          "awayPts": 3.0,
+          "awayR": 1,
+          "awayS": 3,
+          "awayG": 24,
+          "homePlayers": [
+            "Joseph Hovens",
+            "Chung Tan"
+          ],
+          "awayPlayers": [
+            "Mobin Akbatpout",
+            "Darcy Grey"
+          ],
+          "homePositions": {
+            "Joseph Hovens": 1,
+            "Chung Tan": 2
+          },
+          "awayPositions": {
+            "Mobin Akbatpout": 1,
+            "Darcy Grey": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Mobin Akbatpout"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Joseph Hovens"
+              ],
+              "awayPlayers": [
+                "Mobin Akbatpout"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 16,
+              "awayGames": 8,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Chung Tan"
+              ],
+              "awayPlayers": [
+                "Darcy Grey"
+              ],
+              "sets": [
+                [
+                  6,
+                  7
+                ],
+                [
+                  2,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 8,
+              "awayGames": 13,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Joseph Hovens",
+                "Chung Tan"
+              ],
+              "awayPlayers": [
+                "Mobin Akbatpout",
+                "Darcy Grey"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 3,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP009084",
+          "home": "Wheelers Hill",
+          "away": "East Malvern",
+          "homePts": 8.0,
+          "homeR": 3,
+          "homeS": 6,
+          "homeG": 38,
+          "awayPts": 0.0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 18,
+          "homePlayers": [
+            "Ben Pahor",
+            "Karl Wokulski",
+            "Luke Briffa"
+          ],
+          "awayPlayers": [
+            "Martin Di Battista",
+            "Manoj Jampala"
+          ],
+          "homePositions": {
+            "Ben Pahor": 1,
+            "Karl Wokulski": 2,
+            "Luke Briffa": 3
+          },
+          "awayPositions": {
+            "Martin Di Battista": 1,
+            "Manoj Jampala": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Manoj Jampala"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Ben Pahor"
+              ],
+              "awayPlayers": [
+                "Martin Di Battista"
+              ],
+              "sets": [
+                [
+                  6,
+                  0
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 2,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Karl Wokulski"
+              ],
+              "awayPlayers": [
+                "Manoj Jampala"
+              ],
+              "sets": [
+                [
+                  7,
+                  6
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 13,
+              "awayGames": 6,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Ben Pahor",
+                "Luke Briffa"
+              ],
+              "awayPlayers": [
+                "Martin Di Battista",
+                "Manoj Jampala"
+              ],
+              "sets": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 13,
+              "awayGames": 10,
+              "winner": "home"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3131,7 +3605,7 @@ window.SITE_DATA = {
         "name": "Martin Di Battista",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Zlatko Reyer",
@@ -3143,7 +3617,7 @@ window.SITE_DATA = {
         "name": "Manoj Jampala",
         "order": null,
         "emergency": true,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Ryan Fahlbusch",
@@ -3169,10 +3643,16 @@ window.SITE_DATA = {
         "name": "Darcy Grey",
         "order": 2,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Lewis Mortel",
+        "order": null,
+        "emergency": true,
+        "played": 1
+      },
+      {
+        "name": "Mobin Akbatpout",
         "order": null,
         "emergency": true,
         "played": 1
@@ -3195,19 +3675,19 @@ window.SITE_DATA = {
         "name": "Cheniru Madapatha",
         "order": 1,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Lachlan Newby",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Lucas Fang",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       }
     ],
     "Wheelers Hill": [
@@ -3215,19 +3695,19 @@ window.SITE_DATA = {
         "name": "Ben Pahor",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Karl Wokulski",
         "order": 2,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Luke Briffa",
         "order": 2,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Steven Rubinic",
@@ -3241,7 +3721,7 @@ window.SITE_DATA = {
         "name": "Patrick Beraun",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Roger Chen",
@@ -3259,7 +3739,7 @@ window.SITE_DATA = {
         "name": "Jasmine Hassan",
         "order": null,
         "emergency": true,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Max Nguyen",
@@ -3279,13 +3759,13 @@ window.SITE_DATA = {
         "name": "Arian Bagaric",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Filip Pejic",
         "order": null,
         "emergency": true,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Samantha Morales",
@@ -3299,7 +3779,7 @@ window.SITE_DATA = {
         "name": "Brodie McIntosh",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Jensen Hargreaves",
@@ -3311,7 +3791,7 @@ window.SITE_DATA = {
         "name": "Mitch Webster",
         "order": 1,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Joshua Wight",
@@ -3322,7 +3802,7 @@ window.SITE_DATA = {
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-10",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A 7, from trols.org.au.",
     "rounds": [
       {

@@ -4,8 +4,8 @@ window.SITE_DATA = {
     "section": "Open Singles/Doubles A Reserve 2",
     "sectionCode": "AP020",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-12-08",
-    "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
+    "lastUpdated": "2026-12-10",
+    "resultsLoadedFromSite": "10th December 26 @ 07:33:38 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP020&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP020&style=",
     "archives": [
@@ -136,7 +136,7 @@ window.SITE_DATA = {
       "utrDoublesReliability": null,
       "name": "Soe Min Tun",
       "order": 1,
-      "played": 4,
+      "played": 5,
       "emergency": false,
       "emergencyApps": 0
     },
@@ -153,7 +153,7 @@ window.SITE_DATA = {
       "utrDoublesReliability": 40,
       "name": "Tom Maloney",
       "order": 2,
-      "played": 5,
+      "played": 6,
       "emergency": false,
       "emergencyApps": 0
     },
@@ -170,7 +170,7 @@ window.SITE_DATA = {
       "utrDoublesReliability": null,
       "name": "David Thurmond",
       "order": 3,
-      "played": 5,
+      "played": 6,
       "emergency": false,
       "emergencyApps": 0
     },
@@ -3210,6 +3210,471 @@ window.SITE_DATA = {
           "washout": true
         }
       ]
+    },
+    {
+      "round": 8,
+      "date": "2026-12-05",
+      "matches": [
+        {
+          "matchId": "AP020081",
+          "home": "Berwick",
+          "away": "N'hill P'wood White",
+          "homePts": 8.0,
+          "homeR": 3,
+          "homeS": 6,
+          "homeG": 40,
+          "awayPts": 1.0,
+          "awayR": 0,
+          "awayS": 1,
+          "awayG": 14,
+          "homePlayers": [
+            "Soe Min Tun",
+            "David Thurmond",
+            "Tom Maloney"
+          ],
+          "awayPlayers": [
+            "Niklesh Gamage",
+            "Anson Tan"
+          ],
+          "homePositions": {
+            "Soe Min Tun": 1,
+            "David Thurmond": 2,
+            "Tom Maloney": 3
+          },
+          "awayPositions": {
+            "Niklesh Gamage": 1,
+            "Anson Tan": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Niklesh Gamage",
+            "Anson Tan"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Soe Min Tun"
+              ],
+              "awayPlayers": [
+                "Niklesh Gamage"
+              ],
+              "sets": [
+                [
+                  4,
+                  6
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 16,
+              "awayGames": 7,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "David Thurmond"
+              ],
+              "awayPlayers": [
+                "Anson Tan"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 4,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "David Thurmond",
+                "Tom Maloney"
+              ],
+              "awayPlayers": [
+                "Niklesh Gamage",
+                "Anson Tan"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 3,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP020082",
+          "home": "Centenary Park",
+          "away": "Upwey South",
+          "homePts": 0.0,
+          "homeR": 0,
+          "homeS": 0,
+          "homeG": 19,
+          "awayPts": 8.0,
+          "awayR": 3,
+          "awayS": 6,
+          "awayG": 38,
+          "homePlayers": [
+            "Eddie Schroeder",
+            "Heron Cruz",
+            "James Emery"
+          ],
+          "awayPlayers": [
+            "Jethro Cousins",
+            "Charlotte Wilson"
+          ],
+          "homePositions": {
+            "Eddie Schroeder": 1,
+            "Heron Cruz": 2,
+            "James Emery": 3
+          },
+          "awayPositions": {
+            "Jethro Cousins": 1,
+            "Charlotte Wilson": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Eddie Schroeder"
+              ],
+              "awayPlayers": [
+                "Jethro Cousins"
+              ],
+              "sets": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  2,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 2,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Heron Cruz"
+              ],
+              "awayPlayers": [
+                "Charlotte Wilson"
+              ],
+              "sets": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 6,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Eddie Schroeder",
+                "James Emery"
+              ],
+              "awayPlayers": [
+                "Jethro Cousins",
+                "Charlotte Wilson"
+              ],
+              "sets": [
+                [
+                  6,
+                  7
+                ],
+                [
+                  5,
+                  7
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 11,
+              "awayGames": 14,
+              "winner": "away"
+            }
+          ]
+        },
+        {
+          "matchId": "AP020083",
+          "home": "Eildon Park",
+          "away": "Vermont South",
+          "homePts": 8.0,
+          "homeR": 3,
+          "homeS": 6,
+          "homeG": 36,
+          "awayPts": 0.0,
+          "awayR": 0,
+          "awayS": 0,
+          "awayG": 10,
+          "homePlayers": [
+            "Tom Robinson",
+            "Bradley Voysey",
+            "Stuart King"
+          ],
+          "awayPlayers": [
+            "Owen Jones",
+            "Kevin Pan"
+          ],
+          "homePositions": {
+            "Tom Robinson": 1,
+            "Bradley Voysey": 2,
+            "Stuart King": 3
+          },
+          "awayPositions": {
+            "Owen Jones": 1,
+            "Kevin Pan": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Tom Robinson"
+              ],
+              "awayPlayers": [
+                "Owen Jones"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 3,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Bradley Voysey"
+              ],
+              "awayPlayers": [
+                "Kevin Pan"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 2,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Tom Robinson",
+                "Stuart King"
+              ],
+              "awayPlayers": [
+                "Owen Jones",
+                "Kevin Pan"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 5,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP020084",
+          "home": "Essex Heights",
+          "away": "N'hill P'wood Blue",
+          "homePts": 8.0,
+          "homeR": 3,
+          "homeS": 6,
+          "homeG": 40,
+          "awayPts": 1.0,
+          "awayR": 0,
+          "awayS": 1,
+          "awayG": 18,
+          "homePlayers": [
+            "Maksim Gigovic",
+            "Mateja Gigovic"
+          ],
+          "awayPlayers": [
+            "Sasha Jain",
+            "Will Jiang"
+          ],
+          "homePositions": {
+            "Maksim Gigovic": 1,
+            "Mateja Gigovic": 2
+          },
+          "awayPositions": {
+            "Sasha Jain": 1,
+            "Will Jiang": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [
+            "Will Jiang"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Maksim Gigovic"
+              ],
+              "awayPlayers": [
+                "Sasha Jain"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 2,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Mateja Gigovic"
+              ],
+              "awayPlayers": [
+                "Will Jiang"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 6,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Maksim Gigovic",
+                "Mateja Gigovic"
+              ],
+              "awayPlayers": [
+                "Sasha Jain",
+                "Will Jiang"
+              ],
+              "sets": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 16,
+              "awayGames": 10,
+              "winner": "home"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3224,7 +3689,7 @@ window.SITE_DATA = {
         "name": "Sasha Jain",
         "order": 1,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Benjamin Ong",
@@ -3242,7 +3707,7 @@ window.SITE_DATA = {
         "name": "Will Jiang",
         "order": null,
         "emergency": true,
-        "played": 3
+        "played": 4
       }
     ],
     "Vermont South": [
@@ -3253,13 +3718,13 @@ window.SITE_DATA = {
         "played": 4
       },
       {
-        "name": "Kevin Pan",
-        "order": 2,
+        "name": "Owen Jones",
+        "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 6
       },
       {
-        "name": "Owen Jones",
+        "name": "Kevin Pan",
         "order": 2,
         "emergency": false,
         "played": 5
@@ -3267,10 +3732,16 @@ window.SITE_DATA = {
     ],
     "Centenary Park": [
       {
+        "name": "Eddie Schroeder",
+        "order": 1,
+        "emergency": false,
+        "played": 6
+      },
+      {
         "name": "James Emery",
         "order": 1,
         "emergency": false,
-        "played": 2
+        "played": 3
       },
       {
         "name": "Max Schroeder",
@@ -3279,16 +3750,10 @@ window.SITE_DATA = {
         "played": 1
       },
       {
-        "name": "Eddie Schroeder",
-        "order": 2,
-        "emergency": false,
-        "played": 5
-      },
-      {
         "name": "Heron Cruz",
         "order": 2,
         "emergency": false,
-        "played": 2
+        "played": 3
       },
       {
         "name": "No Player 2",
@@ -3314,13 +3779,13 @@ window.SITE_DATA = {
         "name": "Maksim Gigovic",
         "order": 1,
         "emergency": false,
-        "played": 6
+        "played": 7
       },
       {
         "name": "Mateja Gigovic",
         "order": 2,
         "emergency": false,
-        "played": 6
+        "played": 7
       },
       {
         "name": "Darko Gigovic",
@@ -3334,13 +3799,13 @@ window.SITE_DATA = {
         "name": "Bradley Voysey",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Tom Robinson",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Gary Robinson",
@@ -3352,7 +3817,7 @@ window.SITE_DATA = {
         "name": "Stuart King",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       }
     ],
     "N'hill P'wood White": [
@@ -3366,7 +3831,7 @@ window.SITE_DATA = {
         "name": "Anson Tan",
         "order": null,
         "emergency": true,
-        "played": 2
+        "played": 3
       },
       {
         "name": "George Hildebrand",
@@ -3385,6 +3850,12 @@ window.SITE_DATA = {
         "order": null,
         "emergency": true,
         "played": 1
+      },
+      {
+        "name": "Niklesh Gamage",
+        "order": null,
+        "emergency": true,
+        "played": 1
       }
     ],
     "Upwey South": [
@@ -3392,18 +3863,18 @@ window.SITE_DATA = {
         "name": "Jethro Cousins",
         "order": 1,
         "emergency": false,
-        "played": 6
+        "played": 7
       },
       {
         "name": "Charlotte Wilson",
         "order": 2,
         "emergency": false,
-        "played": 6
+        "played": 7
       }
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-10",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A Reserve 2, from trols.org.au.",
     "rounds": [
       {

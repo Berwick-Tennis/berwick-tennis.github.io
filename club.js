@@ -1,8 +1,8 @@
 window.CLUB_DATA = {
   "club": "Berwick",
   "competition": "Saturday PM - Summer 26/27",
-  "lastUpdated": "2026-12-08",
-  "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
+  "lastUpdated": "2026-12-10",
+  "resultsLoadedFromSite": "10th December 26 @ 07:33:38 PM",
   "emergencyLimit": 3,
   "emergencyRule": "WDTA: a player may play as an emergency for another team up to 3 times a season; more than that and they can no longer play in their own section.",
   "teams": [
@@ -81,7 +81,7 @@ window.CLUB_DATA = {
       "name": "Andrew Diakoff",
       "apps": {
         "a7": 6,
-        "rubbers-a1": 1
+        "rubbers-a1": 2
       },
       "regularApps": {
         "a7": 6
@@ -93,12 +93,19 @@ window.CLUB_DATA = {
           "team": "rubbers-a1",
           "opponent": "Oakleigh",
           "source": "scoresheet"
+        },
+        {
+          "date": "2026-12-05",
+          "round": 8,
+          "team": "rubbers-a1",
+          "opponent": "Oakleigh",
+          "source": "scoresheet"
         }
       ],
       "homeTeam": "a7",
       "homeTeamSource": "scoresheet",
-      "emergencyCount": 1,
-      "emergencyStatus": "ok"
+      "emergencyCount": 2,
+      "emergencyStatus": "warn"
     },
     "Andrew Watson": {
       "name": "Andrew Watson",
@@ -151,10 +158,10 @@ window.CLUB_DATA = {
     "Chris Wickenton": {
       "name": "Chris Wickenton",
       "apps": {
-        "a2": 3
+        "a2": 4
       },
       "regularApps": {
-        "a2": 3
+        "a2": 4
       },
       "emergencies": [],
       "homeTeam": "a2",
@@ -165,10 +172,10 @@ window.CLUB_DATA = {
     "Chung Tan": {
       "name": "Chung Tan",
       "apps": {
-        "a7": 6
+        "a7": 7
       },
       "regularApps": {
-        "a7": 6
+        "a7": 7
       },
       "emergencies": [],
       "homeTeam": "a7",
@@ -238,11 +245,11 @@ window.CLUB_DATA = {
     "David Thurmond": {
       "name": "David Thurmond",
       "apps": {
-        "a-res-2": 5,
+        "a-res-2": 6,
         "rubbers-a1": 1
       },
       "regularApps": {
-        "a-res-2": 5
+        "a-res-2": 6
       },
       "emergencies": [
         {
@@ -261,10 +268,10 @@ window.CLUB_DATA = {
     "Declan Pope": {
       "name": "Declan Pope",
       "apps": {
-        "b2": 4
+        "b2": 5
       },
       "regularApps": {
-        "b2": 4
+        "b2": 5
       },
       "emergencies": [],
       "homeTeam": "b2",
@@ -289,10 +296,10 @@ window.CLUB_DATA = {
     "Eric Castricum": {
       "name": "Eric Castricum",
       "apps": {
-        "rubbers-a1": 2
+        "rubbers-a1": 3
       },
       "regularApps": {
-        "rubbers-a1": 2
+        "rubbers-a1": 3
       },
       "emergencies": [],
       "homeTeam": "rubbers-a1",
@@ -303,10 +310,10 @@ window.CLUB_DATA = {
     "Ethan Van Weeghel": {
       "name": "Ethan Van Weeghel",
       "apps": {
-        "b2": 5
+        "b2": 6
       },
       "regularApps": {
-        "b2": 5
+        "b2": 6
       },
       "emergencies": [],
       "homeTeam": "b2",
@@ -331,10 +338,10 @@ window.CLUB_DATA = {
     "Huss Shafai": {
       "name": "Huss Shafai",
       "apps": {
-        "a10": 4
+        "a10": 5
       },
       "regularApps": {
-        "a10": 4
+        "a10": 5
       },
       "emergencies": [],
       "homeTeam": "a10",
@@ -345,10 +352,10 @@ window.CLUB_DATA = {
     "James Southey": {
       "name": "James Southey",
       "apps": {
-        "rubbers-a1": 1
+        "rubbers-a1": 2
       },
       "regularApps": {
-        "rubbers-a1": 1
+        "rubbers-a1": 2
       },
       "emergencies": [],
       "homeTeam": "rubbers-a1",
@@ -359,15 +366,24 @@ window.CLUB_DATA = {
     "John Keecherer": {
       "name": "John Keecherer",
       "apps": {
-        "a-res-2": 4
+        "a-res-2": 4,
+        "rubbers-a1": 1
       },
       "regularApps": {
         "a-res-2": 4
       },
-      "emergencies": [],
+      "emergencies": [
+        {
+          "date": "2026-12-05",
+          "round": 8,
+          "team": "rubbers-a1",
+          "opponent": "Oakleigh",
+          "source": "scoresheet"
+        }
+      ],
       "homeTeam": "a-res-2",
       "homeTeamSource": "scoresheet",
-      "emergencyCount": 0,
+      "emergencyCount": 1,
       "emergencyStatus": "ok"
     },
     "Jordan Gunnoo": {
@@ -387,10 +403,10 @@ window.CLUB_DATA = {
     "Joseph Hovens": {
       "name": "Joseph Hovens",
       "apps": {
-        "a7": 5
+        "a7": 6
       },
       "regularApps": {
-        "a7": 5
+        "a7": 6
       },
       "emergencies": [],
       "homeTeam": "a7",
@@ -421,10 +437,10 @@ window.CLUB_DATA = {
     "Justin Herrmann": {
       "name": "Justin Herrmann",
       "apps": {
-        "a13": 5
+        "a13": 6
       },
       "regularApps": {
-        "a13": 5
+        "a13": 6
       },
       "emergencies": [],
       "homeTeam": "a13",
@@ -449,10 +465,10 @@ window.CLUB_DATA = {
     "Rod McKenzie": {
       "name": "Rod McKenzie",
       "apps": {
-        "a2": 5
+        "a2": 6
       },
       "regularApps": {
-        "a2": 5
+        "a2": 6
       },
       "emergencies": [],
       "homeTeam": "a2",
@@ -486,10 +502,10 @@ window.CLUB_DATA = {
     "Simranjeev Chawla": {
       "name": "Simranjeev Chawla",
       "apps": {
-        "a13": 6
+        "a13": 7
       },
       "regularApps": {
-        "a13": 6
+        "a13": 7
       },
       "emergencies": [],
       "homeTeam": "a13",
@@ -500,10 +516,10 @@ window.CLUB_DATA = {
     "Soe Min Tun": {
       "name": "Soe Min Tun",
       "apps": {
-        "a-res-2": 4
+        "a-res-2": 5
       },
       "regularApps": {
-        "a-res-2": 4
+        "a-res-2": 5
       },
       "emergencies": [],
       "homeTeam": "a-res-2",
@@ -515,10 +531,10 @@ window.CLUB_DATA = {
       "name": "Tom Maloney",
       "apps": {
         "a10": 1,
-        "a-res-2": 5
+        "a-res-2": 6
       },
       "regularApps": {
-        "a-res-2": 5
+        "a-res-2": 6
       },
       "emergencies": [
         {
@@ -537,10 +553,10 @@ window.CLUB_DATA = {
     "Vignesh Pakkiam": {
       "name": "Vignesh Pakkiam",
       "apps": {
-        "a10": 5
+        "a10": 6
       },
       "regularApps": {
-        "a10": 5
+        "a10": 6
       },
       "emergencies": [],
       "homeTeam": "a10",

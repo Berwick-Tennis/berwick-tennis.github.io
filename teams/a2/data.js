@@ -8,8 +8,8 @@ window.SITE_DATA = {
     "sectionCode": "AP004",
     "teamCode": "AP025",
     "ourTeam": "Berwick",
-    "lastUpdated": "2026-12-08",
-    "resultsLoadedFromSite": "3rd December 26 @ 10:13:21 AM",
+    "lastUpdated": "2026-12-10",
+    "resultsLoadedFromSite": "10th December 26 @ 07:33:38 PM",
     "sourceUrl": "https://www.trols.org.au/wdta/results.php?daytime=AP&section=AP004&style=",
     "fixtureUrl": "https://www.trols.org.au/wdta/fixture.php?daytime=AP&section=AP004&style=",
     "dataPath": "teams/a2/data.json",
@@ -129,7 +129,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Chris Wickenton",
-      "played": 3,
+      "played": 4,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -146,7 +146,7 @@ window.SITE_DATA = {
       "utrDoubles": null,
       "utrDoublesReliability": null,
       "name": "Rod McKenzie",
-      "played": 5,
+      "played": 6,
       "emergencyApps": 0,
       "order": 1,
       "emergency": false
@@ -3212,6 +3212,482 @@ window.SITE_DATA = {
           "washout": true
         }
       ]
+    },
+    {
+      "round": 8,
+      "date": "2026-12-05",
+      "matches": [
+        {
+          "matchId": "AP004081",
+          "home": "Langwarrin",
+          "away": "Oakleigh",
+          "homePts": 3.0,
+          "homeR": 1,
+          "homeS": 3,
+          "homeG": 40,
+          "awayPts": 7.0,
+          "awayR": 2,
+          "awayS": 5,
+          "awayG": 39,
+          "homePlayers": [
+            "Tim Scott-sandvik",
+            "Dylan Schmitt"
+          ],
+          "awayPlayers": [
+            "Zac Waterston",
+            "Alexander Marshall"
+          ],
+          "homePositions": {
+            "Tim Scott-sandvik": 1,
+            "Dylan Schmitt": 2
+          },
+          "awayPositions": {
+            "Zac Waterston": 1,
+            "Alexander Marshall": 2
+          },
+          "homeEmergencies": [
+            "Dylan Schmitt"
+          ],
+          "awayEmergencies": [
+            "Alexander Marshall"
+          ],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Tim Scott-sandvik"
+              ],
+              "awayPlayers": [
+                "Zac Waterston"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 18,
+              "awayGames": 12,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Dylan Schmitt"
+              ],
+              "awayPlayers": [
+                "Alexander Marshall"
+              ],
+              "sets": [
+                [
+                  6,
+                  7
+                ],
+                [
+                  2,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 8,
+              "awayGames": 13,
+              "winner": "away"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Tim Scott-sandvik",
+                "Dylan Schmitt"
+              ],
+              "awayPlayers": [
+                "Zac Waterston",
+                "Alexander Marshall"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  5,
+                  7
+                ]
+              ],
+              "homeSets": 1,
+              "awaySets": 2,
+              "homeGames": 14,
+              "awayGames": 14,
+              "winner": "away"
+            }
+          ]
+        },
+        {
+          "matchId": "AP004082",
+          "home": "Burwood",
+          "away": "Burden Park",
+          "homePts": 8.0,
+          "homeR": 3,
+          "homeS": 6,
+          "homeG": 39,
+          "awayPts": 1.0,
+          "awayR": 0,
+          "awayS": 1,
+          "awayG": 11,
+          "homePlayers": [
+            "Max Chew Lee",
+            "Hamish May",
+            "Indiana Wittingslow"
+          ],
+          "awayPlayers": [
+            "Mark Young",
+            "Matt Bris"
+          ],
+          "homePositions": {
+            "Max Chew Lee": 1,
+            "Hamish May": 2,
+            "Indiana Wittingslow": 3
+          },
+          "awayPositions": {
+            "Mark Young": 1,
+            "Matt Bris": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Max Chew Lee"
+              ],
+              "awayPlayers": [
+                "Mark Young"
+              ],
+              "sets": [
+                [
+                  6,
+                  0
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 0,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Hamish May"
+              ],
+              "awayPlayers": [
+                "Matt Bris"
+              ],
+              "sets": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 15,
+              "awayGames": 10,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Max Chew Lee",
+                "Indiana Wittingslow"
+              ],
+              "awayPlayers": [
+                "Mark Young",
+                "Matt Bris"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 1,
+              "winner": "home"
+            }
+          ]
+        },
+        {
+          "matchId": "AP004083",
+          "home": "MCC Glen Iris",
+          "away": "Berwick",
+          "homePts": 7.0,
+          "homeR": 2,
+          "homeS": 5,
+          "homeG": 41,
+          "awayPts": 3.0,
+          "awayR": 1,
+          "awayS": 3,
+          "awayG": 35,
+          "homePlayers": [
+            "Alistair Cairns",
+            "Roman Shrestha"
+          ],
+          "awayPlayers": [
+            "Chris Wickenton",
+            "Rod McKenzie"
+          ],
+          "homePositions": {
+            "Alistair Cairns": 1,
+            "Roman Shrestha": 2
+          },
+          "awayPositions": {
+            "Chris Wickenton": 1,
+            "Rod McKenzie": 2
+          },
+          "homeEmergencies": [],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Alistair Cairns"
+              ],
+              "awayPlayers": [
+                "Chris Wickenton"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 1,
+              "homeGames": 14,
+              "awayGames": 14,
+              "winner": "home"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Roman Shrestha"
+              ],
+              "awayPlayers": [
+                "Rod McKenzie"
+              ],
+              "sets": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 5,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Alistair Cairns",
+                "Roman Shrestha"
+              ],
+              "awayPlayers": [
+                "Chris Wickenton",
+                "Rod McKenzie"
+              ],
+              "sets": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  5,
+                  7
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "homeSets": 1,
+              "awaySets": 2,
+              "homeGames": 15,
+              "awayGames": 16,
+              "winner": "away"
+            }
+          ]
+        },
+        {
+          "matchId": "AP004084",
+          "home": "Narre Warren",
+          "away": "Chadstone",
+          "homePts": 2.0,
+          "homeR": 1,
+          "homeS": 2,
+          "homeG": 25,
+          "awayPts": 6.0,
+          "awayR": 2,
+          "awayS": 4,
+          "awayG": 27,
+          "homePlayers": [
+            "Tyler Robinson",
+            "Max Mitchell",
+            "Christian D'Angelo"
+          ],
+          "awayPlayers": [
+            "Oscar Darke",
+            "Paul Munoz"
+          ],
+          "homePositions": {
+            "Tyler Robinson": 1,
+            "Max Mitchell": 2,
+            "Christian D'Angelo": 3
+          },
+          "awayPositions": {
+            "Oscar Darke": 1,
+            "Paul Munoz": 2
+          },
+          "homeEmergencies": [
+            "Max Mitchell"
+          ],
+          "awayEmergencies": [],
+          "rubbers": [
+            {
+              "rubber": 1,
+              "type": "singles",
+              "homePlayers": [
+                "Tyler Robinson"
+              ],
+              "awayPlayers": [
+                "Oscar Darke"
+              ],
+              "sets": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 6,
+              "awayGames": 12,
+              "winner": "away"
+            },
+            {
+              "rubber": 2,
+              "type": "singles",
+              "homePlayers": [
+                "Max Mitchell"
+              ],
+              "awayPlayers": [
+                "Paul Munoz"
+              ],
+              "sets": [
+                [
+                  6,
+                  2
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "homeSets": 2,
+              "awaySets": 0,
+              "homeGames": 12,
+              "awayGames": 3,
+              "winner": "home"
+            },
+            {
+              "rubber": 3,
+              "type": "doubles",
+              "homePlayers": [
+                "Tyler Robinson",
+                "Christian D'Angelo"
+              ],
+              "awayPlayers": [
+                "Oscar Darke",
+                "Paul Munoz"
+              ],
+              "sets": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "homeSets": 0,
+              "awaySets": 2,
+              "homeGames": 7,
+              "awayGames": 12,
+              "winner": "away"
+            }
+          ]
+        }
+      ]
     }
   ],
   "teamRosters": {
@@ -3220,13 +3696,13 @@ window.SITE_DATA = {
         "name": "Oscar Darke",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Paul Munoz",
-        "order": 1,
+        "order": 2,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Jeremy Karitzis",
@@ -3264,19 +3740,19 @@ window.SITE_DATA = {
         "name": "Max Chew Lee",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Hamish May",
         "order": 2,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Indiana Wittingslow",
         "order": 3,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Ajoy Ganesh Minor",
@@ -3296,7 +3772,7 @@ window.SITE_DATA = {
         "name": "Tyler Robinson",
         "order": 1,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Tyson Mitchell",
@@ -3312,15 +3788,15 @@ window.SITE_DATA = {
       },
       {
         "name": "Christian D'Angelo",
-        "order": 2,
+        "order": 3,
         "emergency": false,
-        "played": 4
+        "played": 5
       },
       {
         "name": "Max Mitchell",
         "order": null,
         "emergency": true,
-        "played": 3
+        "played": 4
       }
     ],
     "MCC Glen Iris": [
@@ -3328,13 +3804,13 @@ window.SITE_DATA = {
         "name": "Alistair Cairns",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Roman Shrestha",
         "order": 2,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Ben Rowler",
@@ -3366,7 +3842,7 @@ window.SITE_DATA = {
         "name": "Tim Scott-sandvik",
         "order": 1,
         "emergency": false,
-        "played": 5
+        "played": 6
       },
       {
         "name": "Thomas George",
@@ -3378,7 +3854,7 @@ window.SITE_DATA = {
         "name": "Dylan Schmitt",
         "order": null,
         "emergency": true,
-        "played": 4
+        "played": 5
       }
     ],
     "Oakleigh": [
@@ -3392,7 +3868,13 @@ window.SITE_DATA = {
         "name": "Zac Waterston",
         "order": 2,
         "emergency": false,
-        "played": 5
+        "played": 6
+      },
+      {
+        "name": "Alexander Marshall",
+        "order": null,
+        "emergency": true,
+        "played": 1
       },
       {
         "name": "George Noble",
@@ -3418,13 +3900,13 @@ window.SITE_DATA = {
         "name": "Mark Young",
         "order": 1,
         "emergency": false,
-        "played": 2
+        "played": 3
       },
       {
         "name": "Matt Bris",
         "order": 1,
         "emergency": false,
-        "played": 3
+        "played": 4
       },
       {
         "name": "Matt Thach",
@@ -3459,7 +3941,7 @@ window.SITE_DATA = {
     ]
   },
   "remainingFixtures": {
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-10",
     "note": "Full fixture for all 8 teams in Open Singles/Doubles A 2, from trols.org.au.",
     "rounds": [
       {
